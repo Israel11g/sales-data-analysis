@@ -1,0 +1,1243 @@
+order_id,date,product,category,region,quantity,unit_price,total
+1000,2026-01-01,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.41,17.41
+1001,2026-01-01,Silla Ergonómica,Oficina,Quito,2,220.33,440.66
+1002,2026-01-01,Lámpara LED,Oficina,Guayaquil,1,22.85,22.85
+1003,2026-01-01,Laptop Pro 14,Electrónica,Ambato,1,957.03,957.03
+1004,2026-01-01,Monitor 27'',Electrónica,Quito,1,291.94,291.94
+1005,2026-01-01,Silla Ergonómica,Oficina,Guayaquil,2,209.23,418.46
+1006,2026-01-01,Monitor 27'',Electrónica,Quito,4,294.65,1178.6
+1007,2026-01-01,Lámpara LED,Oficina,Cuenca,1,25.68,25.68
+1008,2026-01-02,Audífonos Bluetooth,Electrónica,Ambato,1,62.76,62.76
+1009,2026-01-02,Mouse Inalámbrico,Electrónica,Cuenca,1,18.95,18.95
+1010,2026-01-02,Monitor 27'',Electrónica,Guayaquil,2,281.13,562.26
+1011,2026-01-03,Monitor 27'',Electrónica,Ambato,3,296.68,890.04
+1012,2026-01-03,Teclado Mecánico,Electrónica,Cuenca,1,71.5,71.5
+1013,2026-01-03,Mouse Inalámbrico,Electrónica,Guayaquil,2,17.12,34.24
+1014,2026-01-03,Silla Ergonómica,Oficina,Guayaquil,1,206.91,206.91
+1015,2026-01-03,Teclado Mecánico,Electrónica,Guayaquil,2,76.23,152.46
+1016,2026-01-03,Laptop Pro 14,Electrónica,Quito,2,912.17,1824.34
+1017,2026-01-03,Monitor 27'',Electrónica,Cuenca,3,305.37,916.11
+1018,2026-01-04,Lámpara LED,Oficina,Guayaquil,3,24.91,74.73
+1019,2026-01-04,Escritorio Ajustable,Oficina,Cuenca,1,384.46,384.46
+1020,2026-01-04,Lámpara LED,Oficina,Guayaquil,3,24.0,72.0
+1021,2026-01-04,Silla Ergonómica,Oficina,Quito,1,201.0,201.0
+1022,2026-01-04,Mouse Inalámbrico,Electrónica,Ambato,1,17.09,17.09
+1023,2026-01-04,Mouse Inalámbrico,Electrónica,Ambato,1,18.3,18.3
+1024,2026-01-04,Escritorio Ajustable,Oficina,Quito,4,391.06,1564.24
+1025,2026-01-04,Mouse Inalámbrico,Electrónica,Cuenca,2,18.14,36.28
+1026,2026-01-04,Teclado Mecánico,Electrónica,Ambato,1,72.39,72.39
+1027,2026-01-05,Escritorio Ajustable,Oficina,Quito,4,385.43,1541.72
+1028,2026-01-05,Escritorio Ajustable,Oficina,Guayaquil,2,370.94,741.88
+1029,2026-01-05,Silla Ergonómica,Oficina,Quito,1,203.33,203.33
+1030,2026-01-06,Teclado Mecánico,Electrónica,Cuenca,1,68.76,68.76
+1031,2026-01-06,Escritorio Ajustable,Oficina,Quito,1,355.73,355.73
+1032,2026-01-06,Mouse Inalámbrico,Electrónica,Guayaquil,2,18.91,37.82
+1033,2026-01-06,Silla Ergonómica,Oficina,Guayaquil,2,229.25,458.5
+1034,2026-01-06,Escritorio Ajustable,Oficina,Guayaquil,1,376.58,376.58
+1035,2026-01-06,Monitor 27'',Electrónica,Cuenca,2,297.55,595.1
+1036,2026-01-06,Audífonos Bluetooth,Electrónica,Guayaquil,3,58.06,174.18
+1037,2026-01-07,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.28,18.28
+1038,2026-01-07,Monitor 27'',Electrónica,Quito,1,311.91,311.91
+1039,2026-01-07,Monitor 27'',Electrónica,Cuenca,1,280.46,280.46
+1040,2026-01-07,Mouse Inalámbrico,Electrónica,Ambato,1,17.42,17.42
+1041,2026-01-08,Silla Ergonómica,Oficina,Ambato,2,227.12,454.24
+1042,2026-01-08,Monitor 27'',Electrónica,Guayaquil,2,316.55,633.1
+1043,2026-01-08,Mouse Inalámbrico,Electrónica,Ambato,1,17.85,17.85
+1044,2026-01-08,Lámpara LED,Oficina,Quito,1,25.23,25.23
+1045,2026-01-09,Lámpara LED,Oficina,Quito,2,25.5,51.0
+1046,2026-01-09,Monitor 27'',Electrónica,Guayaquil,1,303.94,303.94
+1047,2026-01-09,Lámpara LED,Oficina,Quito,1,24.23,24.23
+1048,2026-01-10,Mouse Inalámbrico,Electrónica,Quito,1,19.42,19.42
+1049,2026-01-10,Mouse Inalámbrico,Electrónica,Guayaquil,3,19.01,57.03
+1050,2026-01-10,Lámpara LED,Oficina,Ambato,1,23.3,23.3
+1051,2026-01-10,Laptop Pro 14,Electrónica,Ambato,1,855.31,855.31
+1052,2026-01-10,Escritorio Ajustable,Oficina,Cuenca,3,386.75,1160.25
+1053,2026-01-10,Lámpara LED,Oficina,Ambato,2,25.24,50.48
+1054,2026-01-10,Silla Ergonómica,Oficina,Quito,1,205.18,205.18
+1055,2026-01-10,Laptop Pro 14,Electrónica,Ambato,2,863.15,1726.3
+1056,2026-01-10,Silla Ergonómica,Oficina,Guayaquil,1,214.76,214.76
+1057,2026-01-10,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.52,18.52
+1058,2026-01-10,Lámpara LED,Oficina,Guayaquil,1,25.84,25.84
+1059,2026-01-10,Laptop Pro 14,Electrónica,Cuenca,2,914.74,1829.48
+1060,2026-01-11,Teclado Mecánico,Electrónica,Cuenca,1,71.95,71.95
+1061,2026-01-11,Audífonos Bluetooth,Electrónica,Quito,1,60.77,60.77
+1062,2026-01-11,Laptop Pro 14,Electrónica,Quito,1,997.28,997.28
+1063,2026-01-11,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.05,18.05
+1064,2026-01-11,Teclado Mecánico,Electrónica,Cuenca,3,77.39,232.17
+1065,2026-01-11,Escritorio Ajustable,Oficina,Cuenca,1,389.52,389.52
+1066,2026-01-11,Laptop Pro 14,Electrónica,Quito,2,934.03,1868.06
+1067,2026-01-11,Silla Ergonómica,Oficina,Guayaquil,1,227.36,227.36
+1068,2026-01-12,Escritorio Ajustable,Oficina,Guayaquil,2,382.9,765.8
+1069,2026-01-12,Escritorio Ajustable,Oficina,Quito,1,356.31,356.31
+1070,2026-01-12,Mouse Inalámbrico,Electrónica,Quito,2,18.95,37.9
+1071,2026-01-12,Laptop Pro 14,Electrónica,Cuenca,1,873.64,873.64
+1072,2026-01-12,Silla Ergonómica,Oficina,Ambato,2,216.21,432.42
+1073,2026-01-13,Laptop Pro 14,Electrónica,Guayaquil,1,989.67,989.67
+1074,2026-01-13,Laptop Pro 14,Electrónica,Guayaquil,2,938.01,1876.02
+1075,2026-01-13,Lámpara LED,Oficina,Quito,1,23.66,23.66
+1076,2026-01-13,Teclado Mecánico,Electrónica,Quito,1,70.31,70.31
+1077,2026-01-13,Teclado Mecánico,Electrónica,Ambato,2,77.45,154.9
+1078,2026-01-13,Silla Ergonómica,Oficina,Guayaquil,3,205.81,617.43
+1079,2026-01-13,Silla Ergonómica,Oficina,Cuenca,3,198.82,596.46
+1080,2026-01-14,Monitor 27'',Electrónica,Quito,1,315.61,315.61
+1081,2026-01-14,Lámpara LED,Oficina,Guayaquil,3,25.72,77.16
+1082,2026-01-14,Monitor 27'',Electrónica,Cuenca,2,300.4,600.8
+1083,2026-01-14,Monitor 27'',Electrónica,Ambato,1,309.69,309.69
+1084,2026-01-14,Teclado Mecánico,Electrónica,Cuenca,1,68.28,68.28
+1085,2026-01-14,Teclado Mecánico,Electrónica,Cuenca,2,72.0,144.0
+1086,2026-01-15,Mouse Inalámbrico,Electrónica,Cuenca,3,17.37,52.11
+1087,2026-01-15,Laptop Pro 14,Electrónica,Cuenca,1,916.93,916.93
+1088,2026-01-15,Lámpara LED,Oficina,Ambato,2,24.42,48.84
+1089,2026-01-16,Monitor 27'',Electrónica,Quito,1,311.96,311.96
+1090,2026-01-16,Monitor 27'',Electrónica,Cuenca,1,282.25,282.25
+1091,2026-01-16,Teclado Mecánico,Electrónica,Cuenca,2,68.9,137.8
+1092,2026-01-16,Escritorio Ajustable,Oficina,Cuenca,2,360.59,721.18
+1093,2026-01-16,Silla Ergonómica,Oficina,Ambato,1,219.94,219.94
+1094,2026-01-16,Silla Ergonómica,Oficina,Quito,2,207.93,415.86
+1095,2026-01-16,Escritorio Ajustable,Oficina,Cuenca,1,366.5,366.5
+1096,2026-01-17,Audífonos Bluetooth,Electrónica,Guayaquil,2,58.6,117.2
+1097,2026-01-17,Mouse Inalámbrico,Electrónica,Cuenca,1,18.49,18.49
+1098,2026-01-17,Mouse Inalámbrico,Electrónica,Cuenca,2,18.73,37.46
+1099,2026-01-17,Monitor 27'',Electrónica,Quito,2,285.85,571.7
+1100,2026-01-17,Monitor 27'',Electrónica,Quito,4,307.42,1229.68
+1101,2026-01-17,Audífonos Bluetooth,Electrónica,Guayaquil,1,59.67,59.67
+1102,2026-01-17,Lámpara LED,Oficina,Quito,1,23.41,23.41
+1103,2026-01-17,Mouse Inalámbrico,Electrónica,Ambato,2,17.26,34.52
+1104,2026-01-17,Laptop Pro 14,Electrónica,Quito,1,985.74,985.74
+1105,2026-01-17,Audífonos Bluetooth,Electrónica,Cuenca,1,58.18,58.18
+1106,2026-01-17,Audífonos Bluetooth,Electrónica,Ambato,2,60.47,120.94
+1107,2026-01-18,Silla Ergonómica,Oficina,Cuenca,2,213.66,427.32
+1108,2026-01-18,Monitor 27'',Electrónica,Ambato,2,291.89,583.78
+1109,2026-01-18,Monitor 27'',Electrónica,Cuenca,1,282.6,282.6
+1110,2026-01-18,Monitor 27'',Electrónica,Quito,1,293.87,293.87
+1111,2026-01-18,Silla Ergonómica,Oficina,Guayaquil,1,210.64,210.64
+1112,2026-01-18,Monitor 27'',Electrónica,Ambato,1,297.95,297.95
+1113,2026-01-18,Lámpara LED,Oficina,Ambato,1,25.62,25.62
+1114,2026-01-18,Laptop Pro 14,Electrónica,Ambato,3,964.1,2892.3
+1115,2026-01-18,Audífonos Bluetooth,Electrónica,Ambato,1,57.17,57.17
+1116,2026-01-18,Lámpara LED,Oficina,Guayaquil,1,25.25,25.25
+1117,2026-01-18,Audífonos Bluetooth,Electrónica,Quito,1,57.92,57.92
+1118,2026-01-18,Lámpara LED,Oficina,Ambato,1,25.05,25.05
+1119,2026-01-19,Silla Ergonómica,Oficina,Quito,2,228.34,456.68
+1120,2026-01-19,Lámpara LED,Oficina,Quito,1,24.99,24.99
+1121,2026-01-19,Lámpara LED,Oficina,Quito,1,24.23,24.23
+1122,2026-01-19,Escritorio Ajustable,Oficina,Cuenca,1,354.06,354.06
+1123,2026-01-19,Teclado Mecánico,Electrónica,Ambato,2,71.77,143.54
+1124,2026-01-19,Escritorio Ajustable,Oficina,Quito,2,368.81,737.62
+1125,2026-01-19,Teclado Mecánico,Electrónica,Quito,1,68.27,68.27
+1126,2026-01-19,Laptop Pro 14,Electrónica,Quito,3,883.41,2650.23
+1127,2026-01-20,Silla Ergonómica,Oficina,Quito,1,213.63,213.63
+1128,2026-01-20,Monitor 27'',Electrónica,Cuenca,1,290.92,290.92
+1129,2026-01-20,Silla Ergonómica,Oficina,Quito,2,229.8,459.6
+1130,2026-01-20,Silla Ergonómica,Oficina,Quito,4,201.57,806.28
+1131,2026-01-20,Escritorio Ajustable,Oficina,Ambato,1,393.76,393.76
+1132,2026-01-20,Lámpara LED,Oficina,Guayaquil,3,23.24,69.72
+1133,2026-01-20,Mouse Inalámbrico,Electrónica,Quito,2,17.49,34.98
+1134,2026-01-21,Laptop Pro 14,Electrónica,Cuenca,1,916.04,916.04
+1135,2026-01-21,Mouse Inalámbrico,Electrónica,Ambato,1,17.6,17.6
+1136,2026-01-21,Audífonos Bluetooth,Electrónica,Ambato,1,62.65,62.65
+1137,2026-01-21,Silla Ergonómica,Oficina,Cuenca,1,222.22,222.22
+1138,2026-01-21,Audífonos Bluetooth,Electrónica,Cuenca,1,61.43,61.43
+1139,2026-01-21,Teclado Mecánico,Electrónica,Quito,3,76.85,230.55
+1140,2026-01-21,Escritorio Ajustable,Oficina,Ambato,3,355.9,1067.7
+1141,2026-01-22,Lámpara LED,Oficina,Cuenca,1,24.35,24.35
+1142,2026-01-22,Silla Ergonómica,Oficina,Cuenca,1,209.71,209.71
+1143,2026-01-22,Teclado Mecánico,Electrónica,Cuenca,1,74.21,74.21
+1144,2026-01-22,Laptop Pro 14,Electrónica,Guayaquil,1,882.23,882.23
+1145,2026-01-22,Lámpara LED,Oficina,Ambato,1,25.34,25.34
+1146,2026-01-22,Audífonos Bluetooth,Electrónica,Cuenca,1,54.16,54.16
+1147,2026-01-22,Monitor 27'',Electrónica,Cuenca,1,290.31,290.31
+1148,2026-01-23,Teclado Mecánico,Electrónica,Cuenca,1,75.89,75.89
+1149,2026-01-23,Teclado Mecánico,Electrónica,Cuenca,2,70.55,141.1
+1150,2026-01-23,Monitor 27'',Electrónica,Quito,1,287.96,287.96
+1151,2026-01-23,Silla Ergonómica,Oficina,Cuenca,1,222.37,222.37
+1152,2026-01-23,Escritorio Ajustable,Oficina,Cuenca,4,389.46,1557.84
+1153,2026-01-23,Monitor 27'',Electrónica,Guayaquil,1,293.06,293.06
+1154,2026-01-24,Laptop Pro 14,Electrónica,Guayaquil,1,954.38,954.38
+1155,2026-01-24,Audífonos Bluetooth,Electrónica,Cuenca,1,54.11,54.11
+1156,2026-01-24,Audífonos Bluetooth,Electrónica,Quito,1,57.07,57.07
+1157,2026-01-24,Escritorio Ajustable,Oficina,Quito,3,369.23,1107.69
+1158,2026-01-24,Lámpara LED,Oficina,Quito,1,24.66,24.66
+1159,2026-01-24,Silla Ergonómica,Oficina,Cuenca,1,216.57,216.57
+1160,2026-01-24,Mouse Inalámbrico,Electrónica,Ambato,4,16.98,67.92
+1161,2026-01-25,Monitor 27'',Electrónica,Ambato,2,296.69,593.38
+1162,2026-01-25,Escritorio Ajustable,Oficina,Cuenca,3,398.43,1195.29
+1163,2026-01-25,Laptop Pro 14,Electrónica,Guayaquil,2,960.46,1920.92
+1164,2026-01-25,Monitor 27'',Electrónica,Guayaquil,1,282.78,282.78
+1165,2026-01-25,Silla Ergonómica,Oficina,Ambato,1,203.17,203.17
+1166,2026-01-25,Audífonos Bluetooth,Electrónica,Quito,2,58.23,116.46
+1167,2026-01-25,Monitor 27'',Electrónica,Ambato,1,292.15,292.15
+1168,2026-01-25,Mouse Inalámbrico,Electrónica,Guayaquil,2,19.21,38.42
+1169,2026-01-25,Lámpara LED,Oficina,Guayaquil,1,23.34,23.34
+1170,2026-01-25,Escritorio Ajustable,Oficina,Guayaquil,2,346.07,692.14
+1171,2026-01-25,Escritorio Ajustable,Oficina,Cuenca,1,388.98,388.98
+1172,2026-01-25,Audífonos Bluetooth,Electrónica,Ambato,1,60.2,60.2
+1173,2026-01-25,Escritorio Ajustable,Oficina,Quito,1,370.15,370.15
+1174,2026-01-26,Laptop Pro 14,Electrónica,Cuenca,3,959.67,2879.01
+1175,2026-01-26,Laptop Pro 14,Electrónica,Quito,1,992.07,992.07
+1176,2026-01-26,Escritorio Ajustable,Oficina,Guayaquil,1,385.5,385.5
+1177,2026-01-26,Audífonos Bluetooth,Electrónica,Cuenca,1,57.98,57.98
+1178,2026-01-26,Silla Ergonómica,Oficina,Ambato,4,212.38,849.52
+1179,2026-01-26,Mouse Inalámbrico,Electrónica,Cuenca,1,17.78,17.78
+1180,2026-01-26,Mouse Inalámbrico,Electrónica,Ambato,3,17.57,52.71
+1181,2026-01-27,Lámpara LED,Oficina,Ambato,2,24.56,49.12
+1182,2026-01-27,Mouse Inalámbrico,Electrónica,Ambato,1,17.55,17.55
+1183,2026-01-27,Laptop Pro 14,Electrónica,Ambato,2,932.32,1864.64
+1184,2026-01-27,Laptop Pro 14,Electrónica,Ambato,1,906.55,906.55
+1185,2026-01-27,Audífonos Bluetooth,Electrónica,Guayaquil,2,55.83,111.66
+1186,2026-01-28,Audífonos Bluetooth,Electrónica,Quito,3,58.36,175.08
+1187,2026-01-28,Monitor 27'',Electrónica,Quito,2,293.45,586.9
+1188,2026-01-28,Lámpara LED,Oficina,Quito,1,26.22,26.22
+1189,2026-01-28,Audífonos Bluetooth,Electrónica,Guayaquil,3,59.83,179.49
+1190,2026-01-28,Audífonos Bluetooth,Electrónica,Cuenca,3,56.63,169.89
+1191,2026-01-29,Audífonos Bluetooth,Electrónica,Guayaquil,4,56.19,224.76
+1192,2026-01-29,Lámpara LED,Oficina,Guayaquil,1,24.75,24.75
+1193,2026-01-29,Mouse Inalámbrico,Electrónica,Ambato,1,18.84,18.84
+1194,2026-01-29,Teclado Mecánico,Electrónica,Quito,3,73.21,219.63
+1195,2026-01-29,Escritorio Ajustable,Oficina,Ambato,2,389.74,779.48
+1196,2026-01-29,Silla Ergonómica,Oficina,Cuenca,1,213.98,213.98
+1197,2026-01-30,Lámpara LED,Oficina,Guayaquil,1,23.71,23.71
+1198,2026-01-30,Monitor 27'',Electrónica,Ambato,1,289.86,289.86
+1199,2026-01-30,Laptop Pro 14,Electrónica,Ambato,1,922.4,922.4
+1200,2026-01-30,Lámpara LED,Oficina,Guayaquil,4,25.47,101.88
+1201,2026-01-30,Audífonos Bluetooth,Electrónica,Cuenca,4,55.14,220.56
+1202,2026-01-30,Mouse Inalámbrico,Electrónica,Ambato,3,17.87,53.61
+1203,2026-01-30,Laptop Pro 14,Electrónica,Guayaquil,2,913.42,1826.84
+1204,2026-01-31,Escritorio Ajustable,Oficina,Quito,1,381.48,381.48
+1205,2026-01-31,Teclado Mecánico,Electrónica,Ambato,3,77.17,231.51
+1206,2026-01-31,Teclado Mecánico,Electrónica,Ambato,2,77.48,154.96
+1207,2026-01-31,Laptop Pro 14,Electrónica,Cuenca,2,888.45,1776.9
+1208,2026-01-31,Monitor 27'',Electrónica,Quito,2,299.18,598.36
+1209,2026-01-31,Mouse Inalámbrico,Electrónica,Quito,1,18.58,18.58
+1210,2026-01-31,Laptop Pro 14,Electrónica,Cuenca,1,863.0,863.0
+1211,2026-01-31,Teclado Mecánico,Electrónica,Ambato,1,70.25,70.25
+1212,2026-02-01,Silla Ergonómica,Oficina,Ambato,1,218.11,218.11
+1213,2026-02-01,Monitor 27'',Electrónica,Guayaquil,1,306.12,306.12
+1214,2026-02-01,Audífonos Bluetooth,Electrónica,Quito,2,58.14,116.28
+1215,2026-02-01,Audífonos Bluetooth,Electrónica,Guayaquil,3,60.1,180.3
+1216,2026-02-01,Mouse Inalámbrico,Electrónica,Cuenca,1,17.61,17.61
+1217,2026-02-01,Lámpara LED,Oficina,Cuenca,2,24.21,48.42
+1218,2026-02-01,Monitor 27'',Electrónica,Quito,4,318.68,1274.72
+1219,2026-02-01,Monitor 27'',Electrónica,Cuenca,1,295.69,295.69
+1220,2026-02-01,Escritorio Ajustable,Oficina,Ambato,1,389.31,389.31
+1221,2026-02-01,Escritorio Ajustable,Oficina,Quito,1,391.31,391.31
+1222,2026-02-02,Audífonos Bluetooth,Electrónica,Guayaquil,2,62.13,124.26
+1223,2026-02-02,Teclado Mecánico,Electrónica,Cuenca,1,69.64,69.64
+1224,2026-02-02,Silla Ergonómica,Oficina,Quito,2,227.81,455.62
+1225,2026-02-02,Escritorio Ajustable,Oficina,Cuenca,2,343.9,687.8
+1226,2026-02-02,Silla Ergonómica,Oficina,Ambato,1,207.74,207.74
+1227,2026-02-02,Silla Ergonómica,Oficina,Cuenca,1,223.95,223.95
+1228,2026-02-02,Escritorio Ajustable,Oficina,Ambato,2,356.65,713.3
+1229,2026-02-03,Teclado Mecánico,Electrónica,Quito,2,72.77,145.54
+1230,2026-02-03,Silla Ergonómica,Oficina,Ambato,2,205.45,410.9
+1231,2026-02-03,Teclado Mecánico,Electrónica,Cuenca,1,71.94,71.94
+1232,2026-02-03,Mouse Inalámbrico,Electrónica,Cuenca,1,18.52,18.52
+1233,2026-02-03,Lámpara LED,Oficina,Quito,2,26.03,52.06
+1234,2026-02-04,Monitor 27'',Electrónica,Cuenca,1,307.81,307.81
+1235,2026-02-04,Monitor 27'',Electrónica,Ambato,2,308.55,617.1
+1236,2026-02-04,Escritorio Ajustable,Oficina,Quito,2,348.65,697.3
+1237,2026-02-04,Laptop Pro 14,Electrónica,Quito,1,925.2,925.2
+1238,2026-02-04,Monitor 27'',Electrónica,Ambato,3,285.31,855.93
+1239,2026-02-04,Teclado Mecánico,Electrónica,Ambato,2,75.86,151.72
+1240,2026-02-04,Silla Ergonómica,Oficina,Ambato,3,219.61,658.83
+1241,2026-02-04,Lámpara LED,Oficina,Cuenca,3,23.55,70.65
+1242,2026-02-05,Audífonos Bluetooth,Electrónica,Cuenca,1,56.13,56.13
+1243,2026-02-05,Mouse Inalámbrico,Electrónica,Cuenca,4,17.67,70.68
+1244,2026-02-05,Laptop Pro 14,Electrónica,Quito,1,882.05,882.05
+1245,2026-02-05,Audífonos Bluetooth,Electrónica,Quito,1,55.91,55.91
+1246,2026-02-06,Teclado Mecánico,Electrónica,Guayaquil,1,68.92,68.92
+1247,2026-02-06,Mouse Inalámbrico,Electrónica,Guayaquil,2,18.19,36.38
+1248,2026-02-06,Monitor 27'',Electrónica,Quito,1,285.86,285.86
+1249,2026-02-07,Silla Ergonómica,Oficina,Quito,1,224.35,224.35
+1250,2026-02-07,Laptop Pro 14,Electrónica,Guayaquil,1,906.05,906.05
+1251,2026-02-07,Teclado Mecánico,Electrónica,Guayaquil,1,70.49,70.49
+1252,2026-02-07,Lámpara LED,Oficina,Ambato,1,25.3,25.3
+1253,2026-02-07,Audífonos Bluetooth,Electrónica,Quito,2,58.62,117.24
+1254,2026-02-07,Audífonos Bluetooth,Electrónica,Quito,1,62.51,62.51
+1255,2026-02-07,Escritorio Ajustable,Oficina,Quito,1,396.95,396.95
+1256,2026-02-07,Audífonos Bluetooth,Electrónica,Quito,2,57.84,115.68
+1257,2026-02-08,Mouse Inalámbrico,Electrónica,Guayaquil,3,17.54,52.62
+1258,2026-02-08,Mouse Inalámbrico,Electrónica,Cuenca,1,18.38,18.38
+1259,2026-02-08,Lámpara LED,Oficina,Ambato,4,24.49,97.96
+1260,2026-02-08,Lámpara LED,Oficina,Guayaquil,1,25.13,25.13
+1261,2026-02-08,Lámpara LED,Oficina,Cuenca,1,23.36,23.36
+1262,2026-02-08,Audífonos Bluetooth,Electrónica,Cuenca,1,60.57,60.57
+1263,2026-02-08,Lámpara LED,Oficina,Guayaquil,1,23.46,23.46
+1264,2026-02-08,Audífonos Bluetooth,Electrónica,Quito,1,61.49,61.49
+1265,2026-02-08,Lámpara LED,Oficina,Guayaquil,1,25.27,25.27
+1266,2026-02-08,Laptop Pro 14,Electrónica,Cuenca,1,935.03,935.03
+1267,2026-02-08,Mouse Inalámbrico,Electrónica,Ambato,1,19.07,19.07
+1268,2026-02-09,Laptop Pro 14,Electrónica,Cuenca,4,940.56,3762.24
+1269,2026-02-09,Mouse Inalámbrico,Electrónica,Ambato,1,17.24,17.24
+1270,2026-02-09,Monitor 27'',Electrónica,Cuenca,2,295.28,590.56
+1271,2026-02-09,Mouse Inalámbrico,Electrónica,Ambato,2,18.24,36.48
+1272,2026-02-09,Laptop Pro 14,Electrónica,Cuenca,2,948.74,1897.48
+1273,2026-02-09,Laptop Pro 14,Electrónica,Cuenca,1,955.13,955.13
+1274,2026-02-09,Teclado Mecánico,Electrónica,Guayaquil,1,69.54,69.54
+1275,2026-02-09,Lámpara LED,Oficina,Quito,1,25.28,25.28
+1276,2026-02-10,Monitor 27'',Electrónica,Guayaquil,1,300.09,300.09
+1277,2026-02-10,Teclado Mecánico,Electrónica,Quito,1,71.15,71.15
+1278,2026-02-10,Laptop Pro 14,Electrónica,Quito,1,962.51,962.51
+1279,2026-02-11,Mouse Inalámbrico,Electrónica,Ambato,1,18.49,18.49
+1280,2026-02-11,Audífonos Bluetooth,Electrónica,Quito,1,55.94,55.94
+1281,2026-02-11,Teclado Mecánico,Electrónica,Ambato,1,70.69,70.69
+1282,2026-02-11,Escritorio Ajustable,Oficina,Quito,1,364.53,364.53
+1283,2026-02-11,Laptop Pro 14,Electrónica,Guayaquil,1,989.71,989.71
+1284,2026-02-11,Escritorio Ajustable,Oficina,Ambato,1,348.84,348.84
+1285,2026-02-11,Lámpara LED,Oficina,Guayaquil,1,23.93,23.93
+1286,2026-02-11,Teclado Mecánico,Electrónica,Quito,1,77.19,77.19
+1287,2026-02-12,Laptop Pro 14,Electrónica,Cuenca,1,866.1,866.1
+1288,2026-02-12,Lámpara LED,Oficina,Ambato,1,25.16,25.16
+1289,2026-02-12,Escritorio Ajustable,Oficina,Cuenca,1,343.19,343.19
+1290,2026-02-12,Silla Ergonómica,Oficina,Cuenca,2,218.4,436.8
+1291,2026-02-12,Mouse Inalámbrico,Electrónica,Ambato,1,16.94,16.94
+1292,2026-02-12,Lámpara LED,Oficina,Cuenca,1,23.98,23.98
+1293,2026-02-13,Teclado Mecánico,Electrónica,Quito,1,76.27,76.27
+1294,2026-02-13,Mouse Inalámbrico,Electrónica,Cuenca,1,17.19,17.19
+1295,2026-02-13,Teclado Mecánico,Electrónica,Guayaquil,2,76.71,153.42
+1296,2026-02-13,Monitor 27'',Electrónica,Guayaquil,1,290.9,290.9
+1297,2026-02-13,Silla Ergonómica,Oficina,Guayaquil,2,219.63,439.26
+1298,2026-02-13,Audífonos Bluetooth,Electrónica,Ambato,1,59.07,59.07
+1299,2026-02-13,Teclado Mecánico,Electrónica,Guayaquil,3,74.56,223.68
+1300,2026-02-13,Audífonos Bluetooth,Electrónica,Cuenca,1,57.98,57.98
+1301,2026-02-14,Laptop Pro 14,Electrónica,Ambato,1,865.57,865.57
+1302,2026-02-14,Audífonos Bluetooth,Electrónica,Cuenca,1,57.32,57.32
+1303,2026-02-14,Mouse Inalámbrico,Electrónica,Quito,2,19.36,38.72
+1304,2026-02-14,Lámpara LED,Oficina,Quito,1,24.58,24.58
+1305,2026-02-14,Audífonos Bluetooth,Electrónica,Guayaquil,3,59.14,177.42
+1306,2026-02-14,Teclado Mecánico,Electrónica,Quito,2,73.14,146.28
+1307,2026-02-14,Audífonos Bluetooth,Electrónica,Cuenca,1,62.09,62.09
+1308,2026-02-14,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.13,17.13
+1309,2026-02-14,Audífonos Bluetooth,Electrónica,Guayaquil,4,58.72,234.88
+1310,2026-02-14,Teclado Mecánico,Electrónica,Ambato,1,70.68,70.68
+1311,2026-02-14,Teclado Mecánico,Electrónica,Cuenca,2,68.09,136.18
+1312,2026-02-15,Mouse Inalámbrico,Electrónica,Cuenca,1,17.72,17.72
+1313,2026-02-15,Silla Ergonómica,Oficina,Guayaquil,1,217.23,217.23
+1314,2026-02-15,Teclado Mecánico,Electrónica,Ambato,1,74.88,74.88
+1315,2026-02-15,Silla Ergonómica,Oficina,Cuenca,1,228.95,228.95
+1316,2026-02-15,Lámpara LED,Oficina,Guayaquil,2,23.73,47.46
+1317,2026-02-15,Mouse Inalámbrico,Electrónica,Cuenca,2,17.82,35.64
+1318,2026-02-15,Laptop Pro 14,Electrónica,Guayaquil,1,880.69,880.69
+1319,2026-02-16,Audífonos Bluetooth,Electrónica,Guayaquil,1,63.0,63.0
+1320,2026-02-16,Mouse Inalámbrico,Electrónica,Quito,1,18.84,18.84
+1321,2026-02-16,Teclado Mecánico,Electrónica,Ambato,3,74.45,223.35
+1322,2026-02-16,Silla Ergonómica,Oficina,Guayaquil,1,225.43,225.43
+1323,2026-02-16,Audífonos Bluetooth,Electrónica,Guayaquil,1,57.28,57.28
+1324,2026-02-17,Escritorio Ajustable,Oficina,Guayaquil,2,386.68,773.36
+1325,2026-02-17,Monitor 27'',Electrónica,Ambato,1,316.6,316.6
+1326,2026-02-17,Monitor 27'',Electrónica,Ambato,1,323.04,323.04
+1327,2026-02-17,Audífonos Bluetooth,Electrónica,Ambato,2,61.0,122.0
+1328,2026-02-17,Silla Ergonómica,Oficina,Guayaquil,2,224.44,448.88
+1329,2026-02-17,Escritorio Ajustable,Oficina,Cuenca,1,369.39,369.39
+1330,2026-02-18,Mouse Inalámbrico,Electrónica,Quito,2,18.08,36.16
+1331,2026-02-18,Escritorio Ajustable,Oficina,Ambato,1,351.14,351.14
+1332,2026-02-18,Silla Ergonómica,Oficina,Guayaquil,2,201.03,402.06
+1333,2026-02-18,Audífonos Bluetooth,Electrónica,Ambato,3,62.37,187.11
+1334,2026-02-18,Laptop Pro 14,Electrónica,Ambato,1,908.29,908.29
+1335,2026-02-18,Mouse Inalámbrico,Electrónica,Quito,1,16.73,16.73
+1336,2026-02-18,Teclado Mecánico,Electrónica,Cuenca,2,69.05,138.1
+1337,2026-02-19,Silla Ergonómica,Oficina,Quito,2,213.48,426.96
+1338,2026-02-19,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.25,17.25
+1339,2026-02-19,Lámpara LED,Oficina,Cuenca,1,23.58,23.58
+1340,2026-02-19,Mouse Inalámbrico,Electrónica,Ambato,1,17.82,17.82
+1341,2026-02-19,Mouse Inalámbrico,Electrónica,Quito,1,19.16,19.16
+1342,2026-02-19,Monitor 27'',Electrónica,Quito,2,292.54,585.08
+1343,2026-02-20,Teclado Mecánico,Electrónica,Quito,1,72.19,72.19
+1344,2026-02-20,Teclado Mecánico,Electrónica,Quito,1,73.42,73.42
+1345,2026-02-20,Lámpara LED,Oficina,Ambato,3,22.66,67.98
+1346,2026-02-20,Teclado Mecánico,Electrónica,Quito,1,67.68,67.68
+1347,2026-02-20,Teclado Mecánico,Electrónica,Quito,1,74.89,74.89
+1348,2026-02-20,Teclado Mecánico,Electrónica,Cuenca,1,71.46,71.46
+1349,2026-02-20,Silla Ergonómica,Oficina,Ambato,2,220.59,441.18
+1350,2026-02-21,Silla Ergonómica,Oficina,Ambato,1,223.61,223.61
+1351,2026-02-21,Laptop Pro 14,Electrónica,Guayaquil,1,861.24,861.24
+1352,2026-02-21,Laptop Pro 14,Electrónica,Ambato,1,899.19,899.19
+1353,2026-02-21,Audífonos Bluetooth,Electrónica,Guayaquil,1,60.78,60.78
+1354,2026-02-21,Escritorio Ajustable,Oficina,Cuenca,1,386.51,386.51
+1355,2026-02-21,Escritorio Ajustable,Oficina,Ambato,1,362.98,362.98
+1356,2026-02-21,Audífonos Bluetooth,Electrónica,Guayaquil,3,57.48,172.44
+1357,2026-02-21,Audífonos Bluetooth,Electrónica,Cuenca,2,57.31,114.62
+1358,2026-02-21,Mouse Inalámbrico,Electrónica,Guayaquil,2,16.87,33.74
+1359,2026-02-21,Escritorio Ajustable,Oficina,Cuenca,1,346.56,346.56
+1360,2026-02-21,Escritorio Ajustable,Oficina,Guayaquil,1,382.91,382.91
+1361,2026-02-22,Teclado Mecánico,Electrónica,Cuenca,1,75.68,75.68
+1362,2026-02-22,Lámpara LED,Oficina,Quito,1,26.18,26.18
+1363,2026-02-22,Mouse Inalámbrico,Electrónica,Guayaquil,2,17.78,35.56
+1364,2026-02-22,Laptop Pro 14,Electrónica,Ambato,1,941.58,941.58
+1365,2026-02-22,Laptop Pro 14,Electrónica,Cuenca,1,888.63,888.63
+1366,2026-02-22,Teclado Mecánico,Electrónica,Guayaquil,1,73.88,73.88
+1367,2026-02-22,Audífonos Bluetooth,Electrónica,Quito,3,57.35,172.05
+1368,2026-02-22,Silla Ergonómica,Oficina,Cuenca,1,211.14,211.14
+1369,2026-02-22,Monitor 27'',Electrónica,Guayaquil,4,280.2,1120.8
+1370,2026-02-22,Audífonos Bluetooth,Electrónica,Quito,1,62.22,62.22
+1371,2026-02-22,Escritorio Ajustable,Oficina,Guayaquil,2,382.13,764.26
+1372,2026-02-22,Escritorio Ajustable,Oficina,Guayaquil,2,398.92,797.84
+1373,2026-02-22,Mouse Inalámbrico,Electrónica,Guayaquil,1,16.86,16.86
+1374,2026-02-23,Audífonos Bluetooth,Electrónica,Cuenca,4,61.29,245.16
+1375,2026-02-23,Teclado Mecánico,Electrónica,Cuenca,2,73.69,147.38
+1376,2026-02-23,Escritorio Ajustable,Oficina,Guayaquil,3,382.57,1147.71
+1377,2026-02-23,Teclado Mecánico,Electrónica,Guayaquil,1,68.87,68.87
+1378,2026-02-23,Silla Ergonómica,Oficina,Cuenca,1,214.3,214.3
+1379,2026-02-23,Teclado Mecánico,Electrónica,Guayaquil,1,78.56,78.56
+1380,2026-02-23,Mouse Inalámbrico,Electrónica,Ambato,1,17.75,17.75
+1381,2026-02-23,Lámpara LED,Oficina,Quito,2,25.59,51.18
+1382,2026-02-24,Teclado Mecánico,Electrónica,Cuenca,2,72.56,145.12
+1383,2026-02-24,Silla Ergonómica,Oficina,Guayaquil,3,223.75,671.25
+1384,2026-02-24,Silla Ergonómica,Oficina,Quito,1,228.05,228.05
+1385,2026-02-24,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.49,17.49
+1386,2026-02-25,Monitor 27'',Electrónica,Cuenca,1,322.75,322.75
+1387,2026-02-25,Mouse Inalámbrico,Electrónica,Cuenca,1,18.41,18.41
+1388,2026-02-25,Silla Ergonómica,Oficina,Quito,2,218.28,436.56
+1389,2026-02-25,Silla Ergonómica,Oficina,Guayaquil,1,217.16,217.16
+1390,2026-02-25,Teclado Mecánico,Electrónica,Quito,2,73.84,147.68
+1391,2026-02-26,Laptop Pro 14,Electrónica,Cuenca,3,964.87,2894.61
+1392,2026-02-26,Monitor 27'',Electrónica,Quito,2,298.37,596.74
+1393,2026-02-26,Audífonos Bluetooth,Electrónica,Cuenca,3,58.91,176.73
+1394,2026-02-27,Monitor 27'',Electrónica,Cuenca,2,310.85,621.7
+1395,2026-02-27,Audífonos Bluetooth,Electrónica,Ambato,1,54.54,54.54
+1396,2026-02-27,Lámpara LED,Oficina,Guayaquil,1,23.27,23.27
+1397,2026-02-27,Teclado Mecánico,Electrónica,Cuenca,3,71.09,213.27
+1398,2026-02-27,Lámpara LED,Oficina,Quito,1,23.89,23.89
+1399,2026-02-27,Teclado Mecánico,Electrónica,Ambato,1,68.88,68.88
+1400,2026-02-28,Mouse Inalámbrico,Electrónica,Ambato,1,19.27,19.27
+1401,2026-02-28,Monitor 27'',Electrónica,Cuenca,4,320.96,1283.84
+1402,2026-02-28,Teclado Mecánico,Electrónica,Ambato,1,69.29,69.29
+1403,2026-02-28,Audífonos Bluetooth,Electrónica,Quito,3,58.48,175.44
+1404,2026-02-28,Lámpara LED,Oficina,Guayaquil,1,26.13,26.13
+1405,2026-02-28,Teclado Mecánico,Electrónica,Ambato,1,70.67,70.67
+1406,2026-02-28,Escritorio Ajustable,Oficina,Ambato,1,390.29,390.29
+1407,2026-03-01,Teclado Mecánico,Electrónica,Ambato,2,71.62,143.24
+1408,2026-03-01,Laptop Pro 14,Electrónica,Cuenca,1,882.74,882.74
+1409,2026-03-01,Mouse Inalámbrico,Electrónica,Cuenca,1,17.9,17.9
+1410,2026-03-01,Mouse Inalámbrico,Electrónica,Cuenca,1,16.92,16.92
+1411,2026-03-01,Teclado Mecánico,Electrónica,Guayaquil,1,71.61,71.61
+1412,2026-03-01,Monitor 27'',Electrónica,Quito,2,297.66,595.32
+1413,2026-03-01,Laptop Pro 14,Electrónica,Ambato,1,956.69,956.69
+1414,2026-03-01,Audífonos Bluetooth,Electrónica,Guayaquil,1,62.04,62.04
+1415,2026-03-02,Teclado Mecánico,Electrónica,Cuenca,1,78.64,78.64
+1416,2026-03-02,Teclado Mecánico,Electrónica,Ambato,1,73.23,73.23
+1417,2026-03-02,Escritorio Ajustable,Oficina,Cuenca,1,342.95,342.95
+1418,2026-03-02,Mouse Inalámbrico,Electrónica,Quito,4,18.27,73.08
+1419,2026-03-02,Audífonos Bluetooth,Electrónica,Guayaquil,1,59.9,59.9
+1420,2026-03-03,Laptop Pro 14,Electrónica,Ambato,1,879.3,879.3
+1421,2026-03-03,Silla Ergonómica,Oficina,Quito,2,205.99,411.98
+1422,2026-03-03,Monitor 27'',Electrónica,Guayaquil,1,293.59,293.59
+1423,2026-03-03,Lámpara LED,Oficina,Ambato,2,24.04,48.08
+1424,2026-03-03,Laptop Pro 14,Electrónica,Cuenca,2,928.91,1857.82
+1425,2026-03-03,Audífonos Bluetooth,Electrónica,Guayaquil,1,56.82,56.82
+1426,2026-03-03,Audífonos Bluetooth,Electrónica,Cuenca,3,57.08,171.24
+1427,2026-03-03,Escritorio Ajustable,Oficina,Guayaquil,2,352.96,705.92
+1428,2026-03-04,Escritorio Ajustable,Oficina,Cuenca,1,397.46,397.46
+1429,2026-03-04,Escritorio Ajustable,Oficina,Ambato,2,381.34,762.68
+1430,2026-03-04,Teclado Mecánico,Electrónica,Cuenca,1,73.81,73.81
+1431,2026-03-04,Escritorio Ajustable,Oficina,Ambato,1,380.57,380.57
+1432,2026-03-04,Lámpara LED,Oficina,Guayaquil,2,26.08,52.16
+1433,2026-03-05,Laptop Pro 14,Electrónica,Cuenca,1,956.77,956.77
+1434,2026-03-05,Audífonos Bluetooth,Electrónica,Guayaquil,2,60.73,121.46
+1435,2026-03-05,Monitor 27'',Electrónica,Cuenca,2,291.61,583.22
+1436,2026-03-05,Silla Ergonómica,Oficina,Guayaquil,1,222.45,222.45
+1437,2026-03-05,Monitor 27'',Electrónica,Guayaquil,1,321.09,321.09
+1438,2026-03-06,Monitor 27'',Electrónica,Ambato,1,298.22,298.22
+1439,2026-03-06,Mouse Inalámbrico,Electrónica,Guayaquil,2,17.03,34.06
+1440,2026-03-06,Lámpara LED,Oficina,Ambato,2,25.8,51.6
+1441,2026-03-06,Audífonos Bluetooth,Electrónica,Cuenca,2,60.8,121.6
+1442,2026-03-06,Teclado Mecánico,Electrónica,Quito,1,68.17,68.17
+1443,2026-03-06,Monitor 27'',Electrónica,Quito,1,312.62,312.62
+1444,2026-03-06,Silla Ergonómica,Oficina,Quito,1,225.64,225.64
+1445,2026-03-06,Lámpara LED,Oficina,Cuenca,2,23.2,46.4
+1446,2026-03-07,Escritorio Ajustable,Oficina,Cuenca,1,348.12,348.12
+1447,2026-03-07,Escritorio Ajustable,Oficina,Ambato,1,378.55,378.55
+1448,2026-03-07,Silla Ergonómica,Oficina,Guayaquil,3,213.44,640.32
+1449,2026-03-07,Mouse Inalámbrico,Electrónica,Cuenca,1,18.68,18.68
+1450,2026-03-07,Silla Ergonómica,Oficina,Cuenca,1,209.12,209.12
+1451,2026-03-08,Silla Ergonómica,Oficina,Ambato,2,219.08,438.16
+1452,2026-03-08,Lámpara LED,Oficina,Quito,1,22.83,22.83
+1453,2026-03-08,Silla Ergonómica,Oficina,Guayaquil,4,213.76,855.04
+1454,2026-03-08,Laptop Pro 14,Electrónica,Cuenca,1,888.56,888.56
+1455,2026-03-08,Teclado Mecánico,Electrónica,Quito,1,75.63,75.63
+1456,2026-03-08,Escritorio Ajustable,Oficina,Quito,2,381.49,762.98
+1457,2026-03-08,Mouse Inalámbrico,Electrónica,Cuenca,1,17.09,17.09
+1458,2026-03-08,Mouse Inalámbrico,Electrónica,Cuenca,2,19.26,38.52
+1459,2026-03-08,Monitor 27'',Electrónica,Guayaquil,1,285.21,285.21
+1460,2026-03-08,Audífonos Bluetooth,Electrónica,Ambato,2,59.45,118.9
+1461,2026-03-09,Audífonos Bluetooth,Electrónica,Guayaquil,2,61.22,122.44
+1462,2026-03-09,Monitor 27'',Electrónica,Quito,2,306.71,613.42
+1463,2026-03-09,Audífonos Bluetooth,Electrónica,Quito,1,57.26,57.26
+1464,2026-03-09,Laptop Pro 14,Electrónica,Guayaquil,2,983.66,1967.32
+1465,2026-03-09,Silla Ergonómica,Oficina,Ambato,1,226.2,226.2
+1466,2026-03-09,Mouse Inalámbrico,Electrónica,Ambato,2,18.64,37.28
+1467,2026-03-09,Mouse Inalámbrico,Electrónica,Quito,3,17.89,53.67
+1468,2026-03-09,Audífonos Bluetooth,Electrónica,Quito,1,57.74,57.74
+1469,2026-03-10,Audífonos Bluetooth,Electrónica,Quito,2,56.77,113.54
+1470,2026-03-10,Lámpara LED,Oficina,Guayaquil,1,22.51,22.51
+1471,2026-03-10,Mouse Inalámbrico,Electrónica,Quito,1,17.61,17.61
+1472,2026-03-10,Laptop Pro 14,Electrónica,Ambato,3,864.84,2594.52
+1473,2026-03-10,Laptop Pro 14,Electrónica,Guayaquil,1,880.65,880.65
+1474,2026-03-10,Lámpara LED,Oficina,Ambato,1,25.84,25.84
+1475,2026-03-10,Lámpara LED,Oficina,Guayaquil,1,25.06,25.06
+1476,2026-03-11,Teclado Mecánico,Electrónica,Ambato,1,78.67,78.67
+1477,2026-03-11,Silla Ergonómica,Oficina,Quito,2,205.35,410.7
+1478,2026-03-11,Laptop Pro 14,Electrónica,Ambato,4,920.98,3683.92
+1479,2026-03-11,Lámpara LED,Oficina,Cuenca,2,23.43,46.86
+1480,2026-03-11,Silla Ergonómica,Oficina,Quito,1,228.93,228.93
+1481,2026-03-11,Laptop Pro 14,Electrónica,Quito,2,914.74,1829.48
+1482,2026-03-11,Monitor 27'',Electrónica,Quito,1,283.69,283.69
+1483,2026-03-11,Audífonos Bluetooth,Electrónica,Quito,1,60.33,60.33
+1484,2026-03-12,Laptop Pro 14,Electrónica,Guayaquil,1,888.39,888.39
+1485,2026-03-12,Laptop Pro 14,Electrónica,Guayaquil,1,996.57,996.57
+1486,2026-03-12,Teclado Mecánico,Electrónica,Cuenca,1,76.19,76.19
+1487,2026-03-12,Monitor 27'',Electrónica,Guayaquil,1,285.66,285.66
+1488,2026-03-13,Escritorio Ajustable,Oficina,Guayaquil,1,373.73,373.73
+1489,2026-03-13,Lámpara LED,Oficina,Cuenca,1,22.68,22.68
+1490,2026-03-13,Lámpara LED,Oficina,Ambato,2,23.7,47.4
+1491,2026-03-13,Lámpara LED,Oficina,Ambato,1,23.91,23.91
+1492,2026-03-13,Monitor 27'',Electrónica,Guayaquil,2,292.98,585.96
+1493,2026-03-13,Audífonos Bluetooth,Electrónica,Ambato,3,59.06,177.18
+1494,2026-03-14,Silla Ergonómica,Oficina,Cuenca,1,206.41,206.41
+1495,2026-03-14,Mouse Inalámbrico,Electrónica,Quito,3,19.0,57.0
+1496,2026-03-14,Monitor 27'',Electrónica,Quito,1,296.54,296.54
+1497,2026-03-14,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.76,18.76
+1498,2026-03-14,Audífonos Bluetooth,Electrónica,Cuenca,1,62.16,62.16
+1499,2026-03-14,Laptop Pro 14,Electrónica,Quito,1,882.08,882.08
+1500,2026-03-14,Audífonos Bluetooth,Electrónica,Guayaquil,3,60.26,180.78
+1501,2026-03-14,Lámpara LED,Oficina,Cuenca,3,24.57,73.71
+1502,2026-03-14,Lámpara LED,Oficina,Cuenca,1,24.93,24.93
+1503,2026-03-14,Escritorio Ajustable,Oficina,Ambato,1,392.32,392.32
+1504,2026-03-14,Mouse Inalámbrico,Electrónica,Cuenca,2,18.65,37.3
+1505,2026-03-14,Monitor 27'',Electrónica,Guayaquil,1,298.25,298.25
+1506,2026-03-14,Silla Ergonómica,Oficina,Ambato,1,216.26,216.26
+1507,2026-03-15,Monitor 27'',Electrónica,Guayaquil,1,296.66,296.66
+1508,2026-03-15,Audífonos Bluetooth,Electrónica,Cuenca,1,62.49,62.49
+1509,2026-03-15,Escritorio Ajustable,Oficina,Ambato,2,369.85,739.7
+1510,2026-03-15,Audífonos Bluetooth,Electrónica,Guayaquil,1,61.15,61.15
+1511,2026-03-15,Silla Ergonómica,Oficina,Quito,2,214.11,428.22
+1512,2026-03-15,Laptop Pro 14,Electrónica,Quito,2,865.59,1731.18
+1513,2026-03-15,Laptop Pro 14,Electrónica,Guayaquil,1,975.06,975.06
+1514,2026-03-15,Mouse Inalámbrico,Electrónica,Ambato,2,16.68,33.36
+1515,2026-03-16,Laptop Pro 14,Electrónica,Ambato,2,950.01,1900.02
+1516,2026-03-16,Audífonos Bluetooth,Electrónica,Ambato,1,58.79,58.79
+1517,2026-03-16,Laptop Pro 14,Electrónica,Cuenca,1,957.91,957.91
+1518,2026-03-16,Laptop Pro 14,Electrónica,Ambato,1,954.44,954.44
+1519,2026-03-16,Silla Ergonómica,Oficina,Guayaquil,1,201.18,201.18
+1520,2026-03-17,Monitor 27'',Electrónica,Cuenca,2,290.74,581.48
+1521,2026-03-17,Escritorio Ajustable,Oficina,Ambato,2,346.5,693.0
+1522,2026-03-17,Audífonos Bluetooth,Electrónica,Guayaquil,1,62.91,62.91
+1523,2026-03-17,Escritorio Ajustable,Oficina,Quito,2,390.33,780.66
+1524,2026-03-18,Lámpara LED,Oficina,Quito,1,24.57,24.57
+1525,2026-03-18,Laptop Pro 14,Electrónica,Ambato,2,866.78,1733.56
+1526,2026-03-18,Teclado Mecánico,Electrónica,Quito,1,77.15,77.15
+1527,2026-03-19,Laptop Pro 14,Electrónica,Ambato,1,983.43,983.43
+1528,2026-03-19,Escritorio Ajustable,Oficina,Cuenca,1,346.24,346.24
+1529,2026-03-19,Laptop Pro 14,Electrónica,Quito,1,976.19,976.19
+1530,2026-03-19,Monitor 27'',Electrónica,Ambato,1,313.98,313.98
+1531,2026-03-19,Mouse Inalámbrico,Electrónica,Ambato,1,18.21,18.21
+1532,2026-03-19,Teclado Mecánico,Electrónica,Quito,1,75.82,75.82
+1533,2026-03-19,Teclado Mecánico,Electrónica,Quito,1,72.42,72.42
+1534,2026-03-20,Lámpara LED,Oficina,Cuenca,4,23.72,94.88
+1535,2026-03-20,Audífonos Bluetooth,Electrónica,Ambato,1,57.2,57.2
+1536,2026-03-20,Lámpara LED,Oficina,Ambato,1,24.7,24.7
+1537,2026-03-20,Mouse Inalámbrico,Electrónica,Guayaquil,2,17.47,34.94
+1538,2026-03-20,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.08,17.08
+1539,2026-03-21,Teclado Mecánico,Electrónica,Cuenca,1,68.53,68.53
+1540,2026-03-21,Audífonos Bluetooth,Electrónica,Guayaquil,1,56.43,56.43
+1541,2026-03-21,Mouse Inalámbrico,Electrónica,Ambato,1,17.9,17.9
+1542,2026-03-21,Mouse Inalámbrico,Electrónica,Quito,1,17.63,17.63
+1543,2026-03-21,Teclado Mecánico,Electrónica,Ambato,3,67.64,202.92
+1544,2026-03-21,Lámpara LED,Oficina,Guayaquil,2,25.22,50.44
+1545,2026-03-21,Silla Ergonómica,Oficina,Cuenca,2,203.59,407.18
+1546,2026-03-21,Escritorio Ajustable,Oficina,Guayaquil,1,350.32,350.32
+1547,2026-03-21,Lámpara LED,Oficina,Quito,1,23.62,23.62
+1548,2026-03-21,Teclado Mecánico,Electrónica,Ambato,1,70.27,70.27
+1549,2026-03-21,Monitor 27'',Electrónica,Quito,1,285.3,285.3
+1550,2026-03-21,Lámpara LED,Oficina,Cuenca,1,24.83,24.83
+1551,2026-03-21,Audífonos Bluetooth,Electrónica,Guayaquil,1,61.34,61.34
+1552,2026-03-22,Monitor 27'',Electrónica,Ambato,1,287.26,287.26
+1553,2026-03-22,Teclado Mecánico,Electrónica,Ambato,1,75.32,75.32
+1554,2026-03-22,Monitor 27'',Electrónica,Ambato,1,292.03,292.03
+1555,2026-03-22,Teclado Mecánico,Electrónica,Guayaquil,1,73.84,73.84
+1556,2026-03-22,Laptop Pro 14,Electrónica,Guayaquil,4,920.78,3683.12
+1557,2026-03-22,Audífonos Bluetooth,Electrónica,Quito,2,61.48,122.96
+1558,2026-03-22,Lámpara LED,Oficina,Cuenca,2,23.02,46.04
+1559,2026-03-22,Monitor 27'',Electrónica,Ambato,1,286.17,286.17
+1560,2026-03-22,Lámpara LED,Oficina,Ambato,1,26.22,26.22
+1561,2026-03-23,Lámpara LED,Oficina,Ambato,1,25.96,25.96
+1562,2026-03-23,Laptop Pro 14,Electrónica,Quito,2,906.23,1812.46
+1563,2026-03-23,Mouse Inalámbrico,Electrónica,Cuenca,2,18.47,36.94
+1564,2026-03-23,Silla Ergonómica,Oficina,Ambato,2,199.46,398.92
+1565,2026-03-23,Teclado Mecánico,Electrónica,Quito,4,72.34,289.36
+1566,2026-03-23,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.07,18.07
+1567,2026-03-23,Audífonos Bluetooth,Electrónica,Guayaquil,1,58.17,58.17
+1568,2026-03-24,Laptop Pro 14,Electrónica,Quito,1,897.1,897.1
+1569,2026-03-24,Mouse Inalámbrico,Electrónica,Cuenca,2,18.68,37.36
+1570,2026-03-24,Escritorio Ajustable,Oficina,Ambato,1,386.7,386.7
+1571,2026-03-24,Teclado Mecánico,Electrónica,Ambato,1,72.43,72.43
+1572,2026-03-24,Teclado Mecánico,Electrónica,Quito,1,68.0,68.0
+1573,2026-03-25,Teclado Mecánico,Electrónica,Guayaquil,2,75.12,150.24
+1574,2026-03-25,Monitor 27'',Electrónica,Cuenca,1,304.66,304.66
+1575,2026-03-25,Lámpara LED,Oficina,Ambato,4,23.37,93.48
+1576,2026-03-26,Silla Ergonómica,Oficina,Ambato,1,219.69,219.69
+1577,2026-03-26,Laptop Pro 14,Electrónica,Ambato,2,980.84,1961.68
+1578,2026-03-26,Lámpara LED,Oficina,Guayaquil,1,25.14,25.14
+1579,2026-03-26,Escritorio Ajustable,Oficina,Quito,2,388.1,776.2
+1580,2026-03-26,Mouse Inalámbrico,Electrónica,Cuenca,2,18.14,36.28
+1581,2026-03-26,Teclado Mecánico,Electrónica,Ambato,1,68.78,68.78
+1582,2026-03-26,Teclado Mecánico,Electrónica,Quito,1,74.38,74.38
+1583,2026-03-26,Teclado Mecánico,Electrónica,Guayaquil,1,72.65,72.65
+1584,2026-03-27,Escritorio Ajustable,Oficina,Guayaquil,3,375.64,1126.92
+1585,2026-03-27,Teclado Mecánico,Electrónica,Guayaquil,1,70.94,70.94
+1586,2026-03-27,Teclado Mecánico,Electrónica,Ambato,2,73.25,146.5
+1587,2026-03-27,Silla Ergonómica,Oficina,Ambato,1,211.96,211.96
+1588,2026-03-27,Silla Ergonómica,Oficina,Guayaquil,1,214.16,214.16
+1589,2026-03-27,Silla Ergonómica,Oficina,Quito,1,212.88,212.88
+1590,2026-03-27,Teclado Mecánico,Electrónica,Guayaquil,4,72.95,291.8
+1591,2026-03-27,Lámpara LED,Oficina,Ambato,4,24.4,97.6
+1592,2026-03-28,Lámpara LED,Oficina,Guayaquil,2,24.16,48.32
+1593,2026-03-28,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.86,18.86
+1594,2026-03-28,Escritorio Ajustable,Oficina,Cuenca,1,354.82,354.82
+1595,2026-03-28,Silla Ergonómica,Oficina,Ambato,2,216.67,433.34
+1596,2026-03-28,Mouse Inalámbrico,Electrónica,Cuenca,1,17.39,17.39
+1597,2026-03-28,Laptop Pro 14,Electrónica,Guayaquil,2,917.89,1835.78
+1598,2026-03-28,Lámpara LED,Oficina,Guayaquil,1,25.61,25.61
+1599,2026-03-28,Escritorio Ajustable,Oficina,Cuenca,3,343.84,1031.52
+1600,2026-03-28,Teclado Mecánico,Electrónica,Quito,3,68.48,205.44
+1601,2026-03-28,Monitor 27'',Electrónica,Cuenca,1,313.3,313.3
+1602,2026-03-28,Lámpara LED,Oficina,Guayaquil,1,23.02,23.02
+1603,2026-03-29,Teclado Mecánico,Electrónica,Guayaquil,1,74.21,74.21
+1604,2026-03-29,Teclado Mecánico,Electrónica,Cuenca,4,70.79,283.16
+1605,2026-03-29,Mouse Inalámbrico,Electrónica,Ambato,1,18.73,18.73
+1606,2026-03-29,Laptop Pro 14,Electrónica,Guayaquil,4,978.55,3914.2
+1607,2026-03-29,Silla Ergonómica,Oficina,Guayaquil,1,221.48,221.48
+1608,2026-03-29,Lámpara LED,Oficina,Cuenca,1,24.67,24.67
+1609,2026-03-30,Lámpara LED,Oficina,Quito,1,22.78,22.78
+1610,2026-03-30,Lámpara LED,Oficina,Cuenca,1,23.54,23.54
+1611,2026-03-30,Audífonos Bluetooth,Electrónica,Quito,4,56.95,227.8
+1612,2026-03-30,Mouse Inalámbrico,Electrónica,Cuenca,2,17.92,35.84
+1613,2026-03-30,Mouse Inalámbrico,Electrónica,Ambato,2,17.75,35.5
+1614,2026-03-30,Monitor 27'',Electrónica,Cuenca,1,294.01,294.01
+1615,2026-03-30,Teclado Mecánico,Electrónica,Ambato,1,68.97,68.97
+1616,2026-03-30,Teclado Mecánico,Electrónica,Quito,3,76.08,228.24
+1617,2026-03-31,Audífonos Bluetooth,Electrónica,Guayaquil,1,62.36,62.36
+1618,2026-03-31,Audífonos Bluetooth,Electrónica,Ambato,1,62.93,62.93
+1619,2026-03-31,Monitor 27'',Electrónica,Cuenca,4,321.29,1285.16
+1620,2026-04-01,Escritorio Ajustable,Oficina,Quito,1,362.54,362.54
+1621,2026-04-01,Teclado Mecánico,Electrónica,Quito,2,74.8,149.6
+1622,2026-04-01,Lámpara LED,Oficina,Guayaquil,2,25.22,50.44
+1623,2026-04-01,Lámpara LED,Oficina,Quito,2,25.14,50.28
+1624,2026-04-02,Audífonos Bluetooth,Electrónica,Ambato,1,59.34,59.34
+1625,2026-04-02,Laptop Pro 14,Electrónica,Quito,1,903.96,903.96
+1626,2026-04-02,Lámpara LED,Oficina,Guayaquil,2,24.29,48.58
+1627,2026-04-02,Lámpara LED,Oficina,Quito,1,25.52,25.52
+1628,2026-04-03,Teclado Mecánico,Electrónica,Guayaquil,3,69.04,207.12
+1629,2026-04-03,Silla Ergonómica,Oficina,Guayaquil,1,216.59,216.59
+1630,2026-04-03,Audífonos Bluetooth,Electrónica,Guayaquil,1,55.92,55.92
+1631,2026-04-03,Lámpara LED,Oficina,Guayaquil,2,24.16,48.32
+1632,2026-04-03,Mouse Inalámbrico,Electrónica,Quito,3,17.04,51.12
+1633,2026-04-04,Teclado Mecánico,Electrónica,Guayaquil,4,71.04,284.16
+1634,2026-04-04,Monitor 27'',Electrónica,Cuenca,1,282.92,282.92
+1635,2026-04-04,Laptop Pro 14,Electrónica,Cuenca,2,948.82,1897.64
+1636,2026-04-04,Monitor 27'',Electrónica,Ambato,1,302.69,302.69
+1637,2026-04-04,Escritorio Ajustable,Oficina,Guayaquil,2,386.68,773.36
+1638,2026-04-04,Audífonos Bluetooth,Electrónica,Quito,1,56.17,56.17
+1639,2026-04-04,Laptop Pro 14,Electrónica,Guayaquil,4,988.08,3952.32
+1640,2026-04-04,Lámpara LED,Oficina,Cuenca,3,24.63,73.89
+1641,2026-04-04,Silla Ergonómica,Oficina,Quito,2,229.5,459.0
+1642,2026-04-04,Laptop Pro 14,Electrónica,Guayaquil,1,856.97,856.97
+1643,2026-04-04,Laptop Pro 14,Electrónica,Ambato,3,990.19,2970.57
+1644,2026-04-04,Escritorio Ajustable,Oficina,Ambato,2,370.56,741.12
+1645,2026-04-05,Mouse Inalámbrico,Electrónica,Guayaquil,2,18.14,36.28
+1646,2026-04-05,Escritorio Ajustable,Oficina,Guayaquil,1,346.5,346.5
+1647,2026-04-05,Silla Ergonómica,Oficina,Quito,1,210.89,210.89
+1648,2026-04-05,Escritorio Ajustable,Oficina,Guayaquil,2,383.61,767.22
+1649,2026-04-05,Laptop Pro 14,Electrónica,Quito,1,986.76,986.76
+1650,2026-04-05,Audífonos Bluetooth,Electrónica,Guayaquil,2,54.5,109.0
+1651,2026-04-05,Mouse Inalámbrico,Electrónica,Quito,1,17.03,17.03
+1652,2026-04-05,Silla Ergonómica,Oficina,Cuenca,1,209.44,209.44
+1653,2026-04-05,Silla Ergonómica,Oficina,Cuenca,1,222.74,222.74
+1654,2026-04-05,Mouse Inalámbrico,Electrónica,Ambato,2,16.73,33.46
+1655,2026-04-05,Escritorio Ajustable,Oficina,Quito,1,356.99,356.99
+1656,2026-04-06,Audífonos Bluetooth,Electrónica,Guayaquil,1,54.5,54.5
+1657,2026-04-06,Teclado Mecánico,Electrónica,Quito,1,76.2,76.2
+1658,2026-04-06,Monitor 27'',Electrónica,Quito,2,279.12,558.24
+1659,2026-04-06,Monitor 27'',Electrónica,Guayaquil,1,295.92,295.92
+1660,2026-04-06,Silla Ergonómica,Oficina,Ambato,3,226.3,678.9
+1661,2026-04-06,Monitor 27'',Electrónica,Cuenca,1,298.36,298.36
+1662,2026-04-07,Mouse Inalámbrico,Electrónica,Quito,1,16.98,16.98
+1663,2026-04-07,Silla Ergonómica,Oficina,Quito,1,215.02,215.02
+1664,2026-04-07,Lámpara LED,Oficina,Cuenca,1,24.24,24.24
+1665,2026-04-07,Escritorio Ajustable,Oficina,Quito,1,373.53,373.53
+1666,2026-04-07,Teclado Mecánico,Electrónica,Cuenca,1,73.84,73.84
+1667,2026-04-08,Monitor 27'',Electrónica,Ambato,1,306.51,306.51
+1668,2026-04-08,Monitor 27'',Electrónica,Guayaquil,2,304.42,608.84
+1669,2026-04-08,Silla Ergonómica,Oficina,Guayaquil,1,211.53,211.53
+1670,2026-04-08,Teclado Mecánico,Electrónica,Quito,2,75.3,150.6
+1671,2026-04-08,Teclado Mecánico,Electrónica,Cuenca,1,74.89,74.89
+1672,2026-04-08,Mouse Inalámbrico,Electrónica,Ambato,1,19.38,19.38
+1673,2026-04-08,Audífonos Bluetooth,Electrónica,Guayaquil,4,62.75,251.0
+1674,2026-04-08,Escritorio Ajustable,Oficina,Ambato,1,394.51,394.51
+1675,2026-04-09,Teclado Mecánico,Electrónica,Quito,1,75.91,75.91
+1676,2026-04-09,Silla Ergonómica,Oficina,Quito,2,211.01,422.02
+1677,2026-04-09,Lámpara LED,Oficina,Cuenca,2,22.99,45.98
+1678,2026-04-09,Escritorio Ajustable,Oficina,Ambato,3,394.78,1184.34
+1679,2026-04-09,Teclado Mecánico,Electrónica,Quito,1,70.56,70.56
+1680,2026-04-09,Monitor 27'',Electrónica,Quito,1,314.81,314.81
+1681,2026-04-09,Silla Ergonómica,Oficina,Cuenca,1,212.84,212.84
+1682,2026-04-09,Lámpara LED,Oficina,Guayaquil,1,23.84,23.84
+1683,2026-04-10,Escritorio Ajustable,Oficina,Quito,1,390.59,390.59
+1684,2026-04-10,Silla Ergonómica,Oficina,Quito,2,208.04,416.08
+1685,2026-04-10,Monitor 27'',Electrónica,Quito,2,294.24,588.48
+1686,2026-04-10,Monitor 27'',Electrónica,Quito,4,297.43,1189.72
+1687,2026-04-10,Escritorio Ajustable,Oficina,Quito,1,398.47,398.47
+1688,2026-04-10,Lámpara LED,Oficina,Guayaquil,3,24.58,73.74
+1689,2026-04-11,Mouse Inalámbrico,Electrónica,Quito,2,17.04,34.08
+1690,2026-04-11,Laptop Pro 14,Electrónica,Guayaquil,2,995.02,1990.04
+1691,2026-04-11,Monitor 27'',Electrónica,Quito,2,296.31,592.62
+1692,2026-04-11,Escritorio Ajustable,Oficina,Quito,3,346.27,1038.81
+1693,2026-04-11,Monitor 27'',Electrónica,Guayaquil,3,299.62,898.86
+1694,2026-04-11,Mouse Inalámbrico,Electrónica,Cuenca,3,18.95,56.85
+1695,2026-04-11,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.93,17.93
+1696,2026-04-11,Lámpara LED,Oficina,Quito,2,23.98,47.96
+1697,2026-04-12,Silla Ergonómica,Oficina,Cuenca,1,227.97,227.97
+1698,2026-04-12,Escritorio Ajustable,Oficina,Guayaquil,1,350.47,350.47
+1699,2026-04-12,Escritorio Ajustable,Oficina,Ambato,1,392.32,392.32
+1700,2026-04-12,Laptop Pro 14,Electrónica,Ambato,1,909.58,909.58
+1701,2026-04-12,Monitor 27'',Electrónica,Guayaquil,2,316.07,632.14
+1702,2026-04-12,Laptop Pro 14,Electrónica,Cuenca,4,966.42,3865.68
+1703,2026-04-12,Audífonos Bluetooth,Electrónica,Cuenca,1,58.36,58.36
+1704,2026-04-12,Lámpara LED,Oficina,Guayaquil,1,22.6,22.6
+1705,2026-04-12,Laptop Pro 14,Electrónica,Quito,3,965.94,2897.82
+1706,2026-04-12,Audífonos Bluetooth,Electrónica,Guayaquil,1,60.9,60.9
+1707,2026-04-12,Silla Ergonómica,Oficina,Cuenca,1,219.68,219.68
+1708,2026-04-13,Laptop Pro 14,Electrónica,Ambato,2,990.06,1980.12
+1709,2026-04-13,Teclado Mecánico,Electrónica,Guayaquil,3,78.65,235.95
+1710,2026-04-13,Silla Ergonómica,Oficina,Cuenca,1,208.49,208.49
+1711,2026-04-13,Laptop Pro 14,Electrónica,Guayaquil,2,905.11,1810.22
+1712,2026-04-13,Monitor 27'',Electrónica,Ambato,2,316.68,633.36
+1713,2026-04-13,Escritorio Ajustable,Oficina,Quito,1,344.16,344.16
+1714,2026-04-13,Monitor 27'',Electrónica,Ambato,2,279.93,559.86
+1715,2026-04-14,Teclado Mecánico,Electrónica,Guayaquil,3,69.77,209.31
+1716,2026-04-14,Teclado Mecánico,Electrónica,Cuenca,2,77.84,155.68
+1717,2026-04-14,Laptop Pro 14,Electrónica,Guayaquil,1,938.59,938.59
+1718,2026-04-15,Teclado Mecánico,Electrónica,Ambato,4,71.7,286.8
+1719,2026-04-15,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.55,17.55
+1720,2026-04-15,Lámpara LED,Oficina,Cuenca,2,26.1,52.2
+1721,2026-04-16,Teclado Mecánico,Electrónica,Guayaquil,1,74.13,74.13
+1722,2026-04-16,Lámpara LED,Oficina,Guayaquil,1,25.08,25.08
+1723,2026-04-16,Silla Ergonómica,Oficina,Ambato,2,229.31,458.62
+1724,2026-04-16,Laptop Pro 14,Electrónica,Guayaquil,1,900.35,900.35
+1725,2026-04-17,Mouse Inalámbrico,Electrónica,Quito,3,17.04,51.12
+1726,2026-04-17,Monitor 27'',Electrónica,Quito,1,293.86,293.86
+1727,2026-04-17,Teclado Mecánico,Electrónica,Guayaquil,1,70.48,70.48
+1728,2026-04-17,Mouse Inalámbrico,Electrónica,Quito,1,18.83,18.83
+1729,2026-04-17,Laptop Pro 14,Electrónica,Guayaquil,1,959.39,959.39
+1730,2026-04-17,Lámpara LED,Oficina,Ambato,1,23.92,23.92
+1731,2026-04-17,Mouse Inalámbrico,Electrónica,Guayaquil,2,18.84,37.68
+1732,2026-04-17,Silla Ergonómica,Oficina,Quito,1,224.37,224.37
+1733,2026-04-18,Teclado Mecánico,Electrónica,Cuenca,1,68.68,68.68
+1734,2026-04-18,Silla Ergonómica,Oficina,Quito,3,203.31,609.93
+1735,2026-04-18,Mouse Inalámbrico,Electrónica,Ambato,1,19.38,19.38
+1736,2026-04-18,Laptop Pro 14,Electrónica,Ambato,1,948.14,948.14
+1737,2026-04-18,Silla Ergonómica,Oficina,Guayaquil,1,208.93,208.93
+1738,2026-04-18,Lámpara LED,Oficina,Cuenca,2,25.21,50.42
+1739,2026-04-18,Escritorio Ajustable,Oficina,Ambato,1,347.47,347.47
+1740,2026-04-19,Audífonos Bluetooth,Electrónica,Ambato,1,57.25,57.25
+1741,2026-04-19,Mouse Inalámbrico,Electrónica,Ambato,1,18.49,18.49
+1742,2026-04-19,Monitor 27'',Electrónica,Cuenca,1,288.62,288.62
+1743,2026-04-19,Mouse Inalámbrico,Electrónica,Ambato,1,16.97,16.97
+1744,2026-04-19,Audífonos Bluetooth,Electrónica,Quito,1,59.95,59.95
+1745,2026-04-19,Lámpara LED,Oficina,Cuenca,1,25.82,25.82
+1746,2026-04-19,Silla Ergonómica,Oficina,Ambato,1,206.69,206.69
+1747,2026-04-19,Escritorio Ajustable,Oficina,Quito,1,357.31,357.31
+1748,2026-04-19,Silla Ergonómica,Oficina,Quito,2,220.03,440.06
+1749,2026-04-19,Teclado Mecánico,Electrónica,Guayaquil,2,72.16,144.32
+1750,2026-04-19,Laptop Pro 14,Electrónica,Ambato,2,971.62,1943.24
+1751,2026-04-19,Audífonos Bluetooth,Electrónica,Cuenca,1,56.12,56.12
+1752,2026-04-19,Mouse Inalámbrico,Electrónica,Quito,1,19.02,19.02
+1753,2026-04-20,Silla Ergonómica,Oficina,Guayaquil,1,222.99,222.99
+1754,2026-04-20,Silla Ergonómica,Oficina,Guayaquil,4,224.68,898.72
+1755,2026-04-20,Laptop Pro 14,Electrónica,Ambato,1,995.83,995.83
+1756,2026-04-20,Monitor 27'',Electrónica,Cuenca,4,308.17,1232.68
+1757,2026-04-20,Teclado Mecánico,Electrónica,Quito,3,77.78,233.34
+1758,2026-04-20,Mouse Inalámbrico,Electrónica,Cuenca,1,17.75,17.75
+1759,2026-04-20,Escritorio Ajustable,Oficina,Quito,1,394.28,394.28
+1760,2026-04-21,Lámpara LED,Oficina,Quito,1,23.06,23.06
+1761,2026-04-21,Mouse Inalámbrico,Electrónica,Cuenca,1,16.93,16.93
+1762,2026-04-21,Teclado Mecánico,Electrónica,Ambato,3,70.47,211.41
+1763,2026-04-21,Audífonos Bluetooth,Electrónica,Guayaquil,1,56.48,56.48
+1764,2026-04-21,Lámpara LED,Oficina,Cuenca,1,25.84,25.84
+1765,2026-04-21,Monitor 27'',Electrónica,Cuenca,1,301.1,301.1
+1766,2026-04-21,Teclado Mecánico,Electrónica,Cuenca,1,76.7,76.7
+1767,2026-04-21,Escritorio Ajustable,Oficina,Quito,1,370.02,370.02
+1768,2026-04-22,Silla Ergonómica,Oficina,Cuenca,1,222.54,222.54
+1769,2026-04-22,Escritorio Ajustable,Oficina,Quito,2,376.48,752.96
+1770,2026-04-22,Monitor 27'',Electrónica,Ambato,1,321.47,321.47
+1771,2026-04-22,Audífonos Bluetooth,Electrónica,Quito,2,61.8,123.6
+1772,2026-04-23,Silla Ergonómica,Oficina,Ambato,1,221.42,221.42
+1773,2026-04-23,Silla Ergonómica,Oficina,Quito,2,215.3,430.6
+1774,2026-04-23,Silla Ergonómica,Oficina,Quito,1,225.49,225.49
+1775,2026-04-23,Monitor 27'',Electrónica,Cuenca,1,281.35,281.35
+1776,2026-04-23,Monitor 27'',Electrónica,Ambato,1,317.29,317.29
+1777,2026-04-23,Mouse Inalámbrico,Electrónica,Ambato,2,17.32,34.64
+1778,2026-04-23,Audífonos Bluetooth,Electrónica,Cuenca,1,61.83,61.83
+1779,2026-04-24,Silla Ergonómica,Oficina,Quito,2,206.54,413.08
+1780,2026-04-24,Escritorio Ajustable,Oficina,Guayaquil,1,344.83,344.83
+1781,2026-04-24,Monitor 27'',Electrónica,Cuenca,2,310.51,621.02
+1782,2026-04-24,Lámpara LED,Oficina,Quito,1,25.74,25.74
+1783,2026-04-24,Audífonos Bluetooth,Electrónica,Quito,3,59.83,179.49
+1784,2026-04-25,Escritorio Ajustable,Oficina,Cuenca,2,382.43,764.86
+1785,2026-04-25,Lámpara LED,Oficina,Ambato,3,25.69,77.07
+1786,2026-04-25,Escritorio Ajustable,Oficina,Ambato,1,359.22,359.22
+1787,2026-04-25,Mouse Inalámbrico,Electrónica,Cuenca,1,19.42,19.42
+1788,2026-04-25,Escritorio Ajustable,Oficina,Quito,1,348.16,348.16
+1789,2026-04-25,Teclado Mecánico,Electrónica,Cuenca,4,74.71,298.84
+1790,2026-04-25,Escritorio Ajustable,Oficina,Cuenca,2,396.27,792.54
+1791,2026-04-25,Monitor 27'',Electrónica,Quito,1,314.59,314.59
+1792,2026-04-26,Teclado Mecánico,Electrónica,Ambato,2,75.61,151.22
+1793,2026-04-26,Escritorio Ajustable,Oficina,Ambato,1,365.86,365.86
+1794,2026-04-26,Laptop Pro 14,Electrónica,Guayaquil,1,996.75,996.75
+1795,2026-04-26,Teclado Mecánico,Electrónica,Ambato,2,70.0,140.0
+1796,2026-04-26,Teclado Mecánico,Electrónica,Guayaquil,1,77.01,77.01
+1797,2026-04-26,Escritorio Ajustable,Oficina,Cuenca,1,349.29,349.29
+1798,2026-04-26,Silla Ergonómica,Oficina,Quito,3,227.69,683.07
+1799,2026-04-26,Monitor 27'',Electrónica,Cuenca,1,313.61,313.61
+1800,2026-04-26,Lámpara LED,Oficina,Cuenca,2,23.74,47.48
+1801,2026-04-26,Escritorio Ajustable,Oficina,Quito,1,348.71,348.71
+1802,2026-04-26,Mouse Inalámbrico,Electrónica,Quito,1,17.19,17.19
+1803,2026-04-26,Lámpara LED,Oficina,Guayaquil,1,24.05,24.05
+1804,2026-04-27,Monitor 27'',Electrónica,Ambato,1,324.9,324.9
+1805,2026-04-27,Silla Ergonómica,Oficina,Quito,1,221.62,221.62
+1806,2026-04-27,Audífonos Bluetooth,Electrónica,Cuenca,1,62.88,62.88
+1807,2026-04-27,Laptop Pro 14,Electrónica,Guayaquil,1,893.98,893.98
+1808,2026-04-28,Silla Ergonómica,Oficina,Quito,1,223.2,223.2
+1809,2026-04-28,Silla Ergonómica,Oficina,Ambato,2,218.91,437.82
+1810,2026-04-28,Lámpara LED,Oficina,Quito,4,23.94,95.76
+1811,2026-04-28,Monitor 27'',Electrónica,Cuenca,2,323.18,646.36
+1812,2026-04-28,Monitor 27'',Electrónica,Guayaquil,1,279.19,279.19
+1813,2026-04-28,Monitor 27'',Electrónica,Guayaquil,2,295.01,590.02
+1814,2026-04-28,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.28,18.28
+1815,2026-04-29,Laptop Pro 14,Electrónica,Cuenca,1,896.44,896.44
+1816,2026-04-29,Lámpara LED,Oficina,Cuenca,3,26.23,78.69
+1817,2026-04-29,Audífonos Bluetooth,Electrónica,Ambato,1,55.7,55.7
+1818,2026-04-30,Monitor 27'',Electrónica,Guayaquil,1,324.8,324.8
+1819,2026-04-30,Laptop Pro 14,Electrónica,Cuenca,1,879.08,879.08
+1820,2026-04-30,Laptop Pro 14,Electrónica,Quito,1,946.25,946.25
+1821,2026-05-01,Laptop Pro 14,Electrónica,Quito,2,948.13,1896.26
+1822,2026-05-01,Laptop Pro 14,Electrónica,Ambato,2,914.39,1828.78
+1823,2026-05-01,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.97,17.97
+1824,2026-05-01,Monitor 27'',Electrónica,Cuenca,2,308.31,616.62
+1825,2026-05-01,Lámpara LED,Oficina,Cuenca,2,24.98,49.96
+1826,2026-05-01,Silla Ergonómica,Oficina,Quito,1,227.65,227.65
+1827,2026-05-01,Escritorio Ajustable,Oficina,Guayaquil,1,348.06,348.06
+1828,2026-05-02,Escritorio Ajustable,Oficina,Cuenca,2,397.47,794.94
+1829,2026-05-02,Lámpara LED,Oficina,Ambato,1,22.65,22.65
+1830,2026-05-02,Monitor 27'',Electrónica,Guayaquil,2,301.35,602.7
+1831,2026-05-02,Laptop Pro 14,Electrónica,Quito,1,867.68,867.68
+1832,2026-05-02,Audífonos Bluetooth,Electrónica,Quito,1,54.81,54.81
+1833,2026-05-02,Mouse Inalámbrico,Electrónica,Ambato,3,18.44,55.32
+1834,2026-05-02,Escritorio Ajustable,Oficina,Guayaquil,1,344.85,344.85
+1835,2026-05-02,Laptop Pro 14,Electrónica,Cuenca,3,906.33,2718.99
+1836,2026-05-02,Lámpara LED,Oficina,Quito,2,22.86,45.72
+1837,2026-05-02,Laptop Pro 14,Electrónica,Guayaquil,3,949.53,2848.59
+1838,2026-05-03,Audífonos Bluetooth,Electrónica,Quito,4,56.41,225.64
+1839,2026-05-03,Teclado Mecánico,Electrónica,Ambato,2,69.56,139.12
+1840,2026-05-03,Lámpara LED,Oficina,Ambato,4,23.52,94.08
+1841,2026-05-03,Audífonos Bluetooth,Electrónica,Guayaquil,2,59.84,119.68
+1842,2026-05-03,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.67,18.67
+1843,2026-05-03,Mouse Inalámbrico,Electrónica,Ambato,1,18.29,18.29
+1844,2026-05-03,Silla Ergonómica,Oficina,Quito,2,223.71,447.42
+1845,2026-05-03,Silla Ergonómica,Oficina,Ambato,1,214.11,214.11
+1846,2026-05-03,Audífonos Bluetooth,Electrónica,Cuenca,1,56.35,56.35
+1847,2026-05-04,Monitor 27'',Electrónica,Cuenca,4,310.15,1240.6
+1848,2026-05-04,Mouse Inalámbrico,Electrónica,Ambato,1,18.67,18.67
+1849,2026-05-04,Teclado Mecánico,Electrónica,Guayaquil,2,74.72,149.44
+1850,2026-05-05,Laptop Pro 14,Electrónica,Ambato,1,988.15,988.15
+1851,2026-05-05,Audífonos Bluetooth,Electrónica,Ambato,3,54.67,164.01
+1852,2026-05-05,Teclado Mecánico,Electrónica,Quito,1,78.41,78.41
+1853,2026-05-05,Monitor 27'',Electrónica,Guayaquil,1,296.61,296.61
+1854,2026-05-05,Mouse Inalámbrico,Electrónica,Ambato,1,18.87,18.87
+1855,2026-05-05,Mouse Inalámbrico,Electrónica,Quito,3,17.89,53.67
+1856,2026-05-05,Audífonos Bluetooth,Electrónica,Ambato,2,54.16,108.32
+1857,2026-05-06,Laptop Pro 14,Electrónica,Quito,1,855.02,855.02
+1858,2026-05-06,Escritorio Ajustable,Oficina,Ambato,3,374.05,1122.15
+1859,2026-05-06,Teclado Mecánico,Electrónica,Guayaquil,1,68.11,68.11
+1860,2026-05-06,Audífonos Bluetooth,Electrónica,Ambato,1,60.91,60.91
+1861,2026-05-06,Teclado Mecánico,Electrónica,Guayaquil,2,68.78,137.56
+1862,2026-05-06,Laptop Pro 14,Electrónica,Cuenca,1,973.26,973.26
+1863,2026-05-07,Teclado Mecánico,Electrónica,Guayaquil,2,68.02,136.04
+1864,2026-05-07,Audífonos Bluetooth,Electrónica,Ambato,1,60.45,60.45
+1865,2026-05-07,Mouse Inalámbrico,Electrónica,Quito,1,17.19,17.19
+1866,2026-05-07,Lámpara LED,Oficina,Guayaquil,1,25.59,25.59
+1867,2026-05-07,Teclado Mecánico,Electrónica,Quito,1,72.16,72.16
+1868,2026-05-07,Audífonos Bluetooth,Electrónica,Guayaquil,1,59.3,59.3
+1869,2026-05-07,Audífonos Bluetooth,Electrónica,Ambato,1,60.63,60.63
+1870,2026-05-08,Audífonos Bluetooth,Electrónica,Guayaquil,3,61.03,183.09
+1871,2026-05-08,Silla Ergonómica,Oficina,Ambato,2,202.24,404.48
+1872,2026-05-08,Teclado Mecánico,Electrónica,Guayaquil,1,71.83,71.83
+1873,2026-05-08,Escritorio Ajustable,Oficina,Cuenca,1,361.54,361.54
+1874,2026-05-08,Audífonos Bluetooth,Electrónica,Cuenca,2,55.24,110.48
+1875,2026-05-08,Teclado Mecánico,Electrónica,Guayaquil,2,78.02,156.04
+1876,2026-05-08,Monitor 27'',Electrónica,Cuenca,1,312.22,312.22
+1877,2026-05-09,Silla Ergonómica,Oficina,Cuenca,1,220.91,220.91
+1878,2026-05-09,Mouse Inalámbrico,Electrónica,Ambato,2,18.21,36.42
+1879,2026-05-09,Escritorio Ajustable,Oficina,Quito,3,366.08,1098.24
+1880,2026-05-09,Mouse Inalámbrico,Electrónica,Quito,1,17.05,17.05
+1881,2026-05-09,Monitor 27'',Electrónica,Cuenca,1,315.53,315.53
+1882,2026-05-09,Escritorio Ajustable,Oficina,Cuenca,1,345.54,345.54
+1883,2026-05-09,Monitor 27'',Electrónica,Ambato,2,280.5,561.0
+1884,2026-05-09,Mouse Inalámbrico,Electrónica,Guayaquil,2,18.52,37.04
+1885,2026-05-09,Lámpara LED,Oficina,Cuenca,1,25.44,25.44
+1886,2026-05-09,Laptop Pro 14,Electrónica,Cuenca,3,910.23,2730.69
+1887,2026-05-09,Laptop Pro 14,Electrónica,Ambato,1,890.82,890.82
+1888,2026-05-10,Monitor 27'',Electrónica,Cuenca,2,323.84,647.68
+1889,2026-05-10,Audífonos Bluetooth,Electrónica,Guayaquil,1,60.14,60.14
+1890,2026-05-10,Silla Ergonómica,Oficina,Quito,2,201.94,403.88
+1891,2026-05-10,Lámpara LED,Oficina,Guayaquil,1,23.49,23.49
+1892,2026-05-10,Escritorio Ajustable,Oficina,Guayaquil,1,368.58,368.58
+1893,2026-05-10,Laptop Pro 14,Electrónica,Quito,1,900.97,900.97
+1894,2026-05-10,Escritorio Ajustable,Oficina,Cuenca,1,374.64,374.64
+1895,2026-05-10,Mouse Inalámbrico,Electrónica,Guayaquil,2,17.53,35.06
+1896,2026-05-11,Mouse Inalámbrico,Electrónica,Ambato,2,17.09,34.18
+1897,2026-05-11,Mouse Inalámbrico,Electrónica,Cuenca,1,19.1,19.1
+1898,2026-05-11,Teclado Mecánico,Electrónica,Ambato,1,69.96,69.96
+1899,2026-05-11,Laptop Pro 14,Electrónica,Guayaquil,1,904.31,904.31
+1900,2026-05-12,Monitor 27'',Electrónica,Cuenca,4,310.74,1242.96
+1901,2026-05-12,Lámpara LED,Oficina,Ambato,3,26.04,78.12
+1902,2026-05-12,Escritorio Ajustable,Oficina,Cuenca,1,358.12,358.12
+1903,2026-05-12,Audífonos Bluetooth,Electrónica,Guayaquil,1,56.67,56.67
+1904,2026-05-12,Teclado Mecánico,Electrónica,Guayaquil,1,78.17,78.17
+1905,2026-05-12,Laptop Pro 14,Electrónica,Guayaquil,2,885.04,1770.08
+1906,2026-05-12,Lámpara LED,Oficina,Ambato,2,23.27,46.54
+1907,2026-05-12,Mouse Inalámbrico,Electrónica,Ambato,2,17.08,34.16
+1908,2026-05-13,Teclado Mecánico,Electrónica,Guayaquil,1,68.32,68.32
+1909,2026-05-13,Escritorio Ajustable,Oficina,Guayaquil,1,374.77,374.77
+1910,2026-05-13,Escritorio Ajustable,Oficina,Ambato,1,367.71,367.71
+1911,2026-05-13,Lámpara LED,Oficina,Quito,1,23.96,23.96
+1912,2026-05-13,Laptop Pro 14,Electrónica,Quito,2,943.11,1886.22
+1913,2026-05-13,Mouse Inalámbrico,Electrónica,Cuenca,1,18.05,18.05
+1914,2026-05-13,Escritorio Ajustable,Oficina,Ambato,2,358.05,716.1
+1915,2026-05-13,Lámpara LED,Oficina,Ambato,1,24.98,24.98
+1916,2026-05-14,Monitor 27'',Electrónica,Cuenca,1,297.18,297.18
+1917,2026-05-14,Silla Ergonómica,Oficina,Cuenca,1,227.27,227.27
+1918,2026-05-14,Laptop Pro 14,Electrónica,Quito,1,934.1,934.1
+1919,2026-05-14,Laptop Pro 14,Electrónica,Quito,1,940.02,940.02
+1920,2026-05-15,Monitor 27'',Electrónica,Cuenca,2,321.01,642.02
+1921,2026-05-15,Monitor 27'',Electrónica,Guayaquil,1,309.04,309.04
+1922,2026-05-15,Silla Ergonómica,Oficina,Cuenca,1,218.36,218.36
+1923,2026-05-15,Monitor 27'',Electrónica,Quito,1,310.2,310.2
+1924,2026-05-15,Audífonos Bluetooth,Electrónica,Quito,2,54.66,109.32
+1925,2026-05-16,Monitor 27'',Electrónica,Cuenca,2,301.65,603.3
+1926,2026-05-16,Teclado Mecánico,Electrónica,Quito,1,74.87,74.87
+1927,2026-05-16,Escritorio Ajustable,Oficina,Cuenca,2,393.31,786.62
+1928,2026-05-16,Audífonos Bluetooth,Electrónica,Cuenca,1,59.55,59.55
+1929,2026-05-16,Silla Ergonómica,Oficina,Cuenca,1,210.03,210.03
+1930,2026-05-16,Lámpara LED,Oficina,Guayaquil,1,23.67,23.67
+1931,2026-05-16,Lámpara LED,Oficina,Cuenca,1,23.85,23.85
+1932,2026-05-17,Audífonos Bluetooth,Electrónica,Quito,1,56.75,56.75
+1933,2026-05-17,Silla Ergonómica,Oficina,Cuenca,2,200.71,401.42
+1934,2026-05-17,Silla Ergonómica,Oficina,Quito,3,204.48,613.44
+1935,2026-05-17,Mouse Inalámbrico,Electrónica,Quito,3,19.01,57.03
+1936,2026-05-17,Lámpara LED,Oficina,Quito,2,23.3,46.6
+1937,2026-05-17,Escritorio Ajustable,Oficina,Ambato,1,398.93,398.93
+1938,2026-05-17,Silla Ergonómica,Oficina,Cuenca,1,205.37,205.37
+1939,2026-05-17,Silla Ergonómica,Oficina,Ambato,1,214.84,214.84
+1940,2026-05-17,Teclado Mecánico,Electrónica,Guayaquil,1,74.96,74.96
+1941,2026-05-17,Silla Ergonómica,Oficina,Guayaquil,1,203.91,203.91
+1942,2026-05-17,Audífonos Bluetooth,Electrónica,Ambato,3,54.36,163.08
+1943,2026-05-18,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.3,17.3
+1944,2026-05-18,Teclado Mecánico,Electrónica,Quito,1,77.83,77.83
+1945,2026-05-18,Laptop Pro 14,Electrónica,Cuenca,4,901.18,3604.72
+1946,2026-05-18,Escritorio Ajustable,Oficina,Ambato,1,374.5,374.5
+1947,2026-05-19,Lámpara LED,Oficina,Quito,1,24.95,24.95
+1948,2026-05-19,Escritorio Ajustable,Oficina,Ambato,1,393.71,393.71
+1949,2026-05-19,Teclado Mecánico,Electrónica,Ambato,2,71.38,142.76
+1950,2026-05-19,Laptop Pro 14,Electrónica,Guayaquil,1,874.8,874.8
+1951,2026-05-19,Monitor 27'',Electrónica,Guayaquil,1,308.92,308.92
+1952,2026-05-19,Silla Ergonómica,Oficina,Quito,1,209.95,209.95
+1953,2026-05-19,Monitor 27'',Electrónica,Quito,1,294.36,294.36
+1954,2026-05-19,Audífonos Bluetooth,Electrónica,Guayaquil,2,58.31,116.62
+1955,2026-05-20,Lámpara LED,Oficina,Guayaquil,1,22.66,22.66
+1956,2026-05-20,Silla Ergonómica,Oficina,Guayaquil,2,199.29,398.58
+1957,2026-05-20,Laptop Pro 14,Electrónica,Ambato,1,986.45,986.45
+1958,2026-05-20,Laptop Pro 14,Electrónica,Cuenca,3,958.74,2876.22
+1959,2026-05-20,Mouse Inalámbrico,Electrónica,Ambato,1,18.33,18.33
+1960,2026-05-20,Audífonos Bluetooth,Electrónica,Guayaquil,1,61.47,61.47
+1961,2026-05-20,Silla Ergonómica,Oficina,Guayaquil,2,214.86,429.72
+1962,2026-05-20,Teclado Mecánico,Electrónica,Quito,3,74.21,222.63
+1963,2026-05-21,Lámpara LED,Oficina,Guayaquil,1,22.91,22.91
+1964,2026-05-21,Lámpara LED,Oficina,Guayaquil,2,24.77,49.54
+1965,2026-05-21,Audífonos Bluetooth,Electrónica,Quito,3,59.4,178.2
+1966,2026-05-21,Mouse Inalámbrico,Electrónica,Quito,1,17.01,17.01
+1967,2026-05-22,Lámpara LED,Oficina,Quito,1,23.89,23.89
+1968,2026-05-22,Lámpara LED,Oficina,Ambato,1,25.51,25.51
+1969,2026-05-22,Teclado Mecánico,Electrónica,Quito,1,75.84,75.84
+1970,2026-05-22,Lámpara LED,Oficina,Guayaquil,1,24.29,24.29
+1971,2026-05-22,Mouse Inalámbrico,Electrónica,Ambato,1,19.08,19.08
+1972,2026-05-22,Escritorio Ajustable,Oficina,Quito,1,382.42,382.42
+1973,2026-05-22,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.69,17.69
+1974,2026-05-22,Teclado Mecánico,Electrónica,Ambato,1,68.7,68.7
+1975,2026-05-23,Escritorio Ajustable,Oficina,Cuenca,1,372.56,372.56
+1976,2026-05-23,Escritorio Ajustable,Oficina,Guayaquil,4,364.65,1458.6
+1977,2026-05-23,Lámpara LED,Oficina,Guayaquil,1,24.59,24.59
+1978,2026-05-23,Teclado Mecánico,Electrónica,Cuenca,1,72.94,72.94
+1979,2026-05-23,Teclado Mecánico,Electrónica,Guayaquil,2,71.98,143.96
+1980,2026-05-23,Mouse Inalámbrico,Electrónica,Guayaquil,2,17.89,35.78
+1981,2026-05-23,Mouse Inalámbrico,Electrónica,Cuenca,1,17.76,17.76
+1982,2026-05-23,Laptop Pro 14,Electrónica,Quito,1,992.45,992.45
+1983,2026-05-23,Mouse Inalámbrico,Electrónica,Ambato,2,17.96,35.92
+1984,2026-05-23,Mouse Inalámbrico,Electrónica,Quito,1,17.27,17.27
+1985,2026-05-23,Laptop Pro 14,Electrónica,Ambato,2,987.62,1975.24
+1986,2026-05-23,Escritorio Ajustable,Oficina,Guayaquil,2,376.06,752.12
+1987,2026-05-23,Audífonos Bluetooth,Electrónica,Cuenca,1,55.82,55.82
+1988,2026-05-23,Monitor 27'',Electrónica,Guayaquil,1,306.88,306.88
+1989,2026-05-24,Laptop Pro 14,Electrónica,Guayaquil,1,948.34,948.34
+1990,2026-05-24,Mouse Inalámbrico,Electrónica,Cuenca,4,18.81,75.24
+1991,2026-05-24,Lámpara LED,Oficina,Quito,1,23.25,23.25
+1992,2026-05-24,Mouse Inalámbrico,Electrónica,Cuenca,3,18.18,54.54
+1993,2026-05-24,Teclado Mecánico,Electrónica,Guayaquil,4,70.61,282.44
+1994,2026-05-24,Audífonos Bluetooth,Electrónica,Cuenca,3,59.17,177.51
+1995,2026-05-24,Silla Ergonómica,Oficina,Quito,1,201.51,201.51
+1996,2026-05-24,Escritorio Ajustable,Oficina,Cuenca,1,348.67,348.67
+1997,2026-05-24,Escritorio Ajustable,Oficina,Ambato,2,397.07,794.14
+1998,2026-05-24,Monitor 27'',Electrónica,Ambato,2,323.7,647.4
+1999,2026-05-25,Audífonos Bluetooth,Electrónica,Ambato,3,61.76,185.28
+2000,2026-05-25,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.71,17.71
+2001,2026-05-25,Monitor 27'',Electrónica,Cuenca,2,298.18,596.36
+2002,2026-05-25,Laptop Pro 14,Electrónica,Cuenca,2,892.53,1785.06
+2003,2026-05-25,Mouse Inalámbrico,Electrónica,Cuenca,1,18.73,18.73
+2004,2026-05-25,Mouse Inalámbrico,Electrónica,Cuenca,1,17.15,17.15
+2005,2026-05-25,Teclado Mecánico,Electrónica,Guayaquil,1,73.95,73.95
+2006,2026-05-25,Monitor 27'',Electrónica,Guayaquil,1,288.28,288.28
+2007,2026-05-26,Monitor 27'',Electrónica,Cuenca,1,317.82,317.82
+2008,2026-05-26,Silla Ergonómica,Oficina,Quito,2,201.96,403.92
+2009,2026-05-26,Audífonos Bluetooth,Electrónica,Quito,2,60.88,121.76
+2010,2026-05-26,Audífonos Bluetooth,Electrónica,Cuenca,1,56.84,56.84
+2011,2026-05-26,Audífonos Bluetooth,Electrónica,Cuenca,1,60.88,60.88
+2012,2026-05-27,Monitor 27'',Electrónica,Ambato,2,284.96,569.92
+2013,2026-05-27,Audífonos Bluetooth,Electrónica,Cuenca,3,54.29,162.87
+2014,2026-05-27,Lámpara LED,Oficina,Ambato,3,25.41,76.23
+2015,2026-05-27,Mouse Inalámbrico,Electrónica,Quito,2,17.93,35.86
+2016,2026-05-27,Laptop Pro 14,Electrónica,Quito,2,909.07,1818.14
+2017,2026-05-27,Teclado Mecánico,Electrónica,Guayaquil,1,77.2,77.2
+2018,2026-05-28,Escritorio Ajustable,Oficina,Cuenca,1,368.87,368.87
+2019,2026-05-28,Teclado Mecánico,Electrónica,Ambato,1,72.27,72.27
+2020,2026-05-28,Teclado Mecánico,Electrónica,Ambato,1,72.01,72.01
+2021,2026-05-28,Silla Ergonómica,Oficina,Guayaquil,1,230.32,230.32
+2022,2026-05-28,Mouse Inalámbrico,Electrónica,Ambato,2,18.88,37.76
+2023,2026-05-28,Lámpara LED,Oficina,Guayaquil,1,25.5,25.5
+2024,2026-05-28,Audífonos Bluetooth,Electrónica,Ambato,2,55.59,111.18
+2025,2026-05-29,Teclado Mecánico,Electrónica,Quito,2,70.88,141.76
+2026,2026-05-29,Lámpara LED,Oficina,Guayaquil,1,23.11,23.11
+2027,2026-05-29,Escritorio Ajustable,Oficina,Ambato,1,377.9,377.9
+2028,2026-05-29,Teclado Mecánico,Electrónica,Cuenca,1,71.55,71.55
+2029,2026-05-30,Lámpara LED,Oficina,Guayaquil,1,25.75,25.75
+2030,2026-05-30,Silla Ergonómica,Oficina,Cuenca,4,207.39,829.56
+2031,2026-05-30,Audífonos Bluetooth,Electrónica,Quito,2,58.02,116.04
+2032,2026-05-30,Lámpara LED,Oficina,Guayaquil,2,24.24,48.48
+2033,2026-05-30,Silla Ergonómica,Oficina,Ambato,2,228.64,457.28
+2034,2026-05-30,Lámpara LED,Oficina,Guayaquil,2,22.77,45.54
+2035,2026-05-30,Teclado Mecánico,Electrónica,Cuenca,1,71.06,71.06
+2036,2026-05-31,Lámpara LED,Oficina,Cuenca,1,24.17,24.17
+2037,2026-05-31,Audífonos Bluetooth,Electrónica,Quito,1,55.65,55.65
+2038,2026-05-31,Silla Ergonómica,Oficina,Quito,2,219.85,439.7
+2039,2026-05-31,Monitor 27'',Electrónica,Quito,1,283.79,283.79
+2040,2026-05-31,Audífonos Bluetooth,Electrónica,Ambato,1,54.24,54.24
+2041,2026-05-31,Mouse Inalámbrico,Electrónica,Quito,1,18.37,18.37
+2042,2026-05-31,Lámpara LED,Oficina,Cuenca,1,23.43,23.43
+2043,2026-05-31,Audífonos Bluetooth,Electrónica,Guayaquil,2,55.18,110.36
+2044,2026-05-31,Laptop Pro 14,Electrónica,Cuenca,1,905.85,905.85
+2045,2026-05-31,Audífonos Bluetooth,Electrónica,Cuenca,1,61.84,61.84
+2046,2026-05-31,Audífonos Bluetooth,Electrónica,Guayaquil,1,62.54,62.54
+2047,2026-05-31,Audífonos Bluetooth,Electrónica,Ambato,2,59.72,119.44
+2048,2026-06-01,Escritorio Ajustable,Oficina,Guayaquil,3,369.45,1108.35
+2049,2026-06-01,Mouse Inalámbrico,Electrónica,Cuenca,1,17.67,17.67
+2050,2026-06-01,Silla Ergonómica,Oficina,Guayaquil,1,198.0,198.0
+2051,2026-06-01,Teclado Mecánico,Electrónica,Ambato,1,73.52,73.52
+2052,2026-06-01,Audífonos Bluetooth,Electrónica,Cuenca,1,60.89,60.89
+2053,2026-06-01,Monitor 27'',Electrónica,Guayaquil,2,304.49,608.98
+2054,2026-06-01,Lámpara LED,Oficina,Guayaquil,3,24.14,72.42
+2055,2026-06-02,Lámpara LED,Oficina,Quito,2,23.33,46.66
+2056,2026-06-02,Lámpara LED,Oficina,Cuenca,2,24.44,48.88
+2057,2026-06-02,Escritorio Ajustable,Oficina,Cuenca,2,372.32,744.64
+2058,2026-06-02,Lámpara LED,Oficina,Guayaquil,1,22.76,22.76
+2059,2026-06-03,Mouse Inalámbrico,Electrónica,Cuenca,2,18.36,36.72
+2060,2026-06-03,Audífonos Bluetooth,Electrónica,Quito,1,54.17,54.17
+2061,2026-06-03,Laptop Pro 14,Electrónica,Cuenca,1,869.57,869.57
+2062,2026-06-03,Silla Ergonómica,Oficina,Guayaquil,2,221.99,443.98
+2063,2026-06-03,Mouse Inalámbrico,Electrónica,Cuenca,1,18.02,18.02
+2064,2026-06-04,Escritorio Ajustable,Oficina,Cuenca,2,370.41,740.82
+2065,2026-06-04,Audífonos Bluetooth,Electrónica,Quito,2,54.29,108.58
+2066,2026-06-04,Silla Ergonómica,Oficina,Quito,1,223.6,223.6
+2067,2026-06-04,Audífonos Bluetooth,Electrónica,Cuenca,1,62.06,62.06
+2068,2026-06-04,Lámpara LED,Oficina,Guayaquil,2,22.96,45.92
+2069,2026-06-04,Lámpara LED,Oficina,Quito,2,24.16,48.32
+2070,2026-06-05,Audífonos Bluetooth,Electrónica,Guayaquil,2,54.85,109.7
+2071,2026-06-05,Audífonos Bluetooth,Electrónica,Cuenca,1,62.65,62.65
+2072,2026-06-05,Silla Ergonómica,Oficina,Quito,2,199.39,398.78
+2073,2026-06-05,Escritorio Ajustable,Oficina,Cuenca,1,359.03,359.03
+2074,2026-06-06,Mouse Inalámbrico,Electrónica,Quito,1,17.85,17.85
+2075,2026-06-06,Silla Ergonómica,Oficina,Ambato,2,217.29,434.58
+2076,2026-06-06,Monitor 27'',Electrónica,Ambato,1,280.95,280.95
+2077,2026-06-06,Silla Ergonómica,Oficina,Guayaquil,1,200.95,200.95
+2078,2026-06-06,Audífonos Bluetooth,Electrónica,Quito,1,59.57,59.57
+2079,2026-06-06,Laptop Pro 14,Electrónica,Quito,1,876.93,876.93
+2080,2026-06-07,Monitor 27'',Electrónica,Cuenca,1,304.96,304.96
+2081,2026-06-07,Audífonos Bluetooth,Electrónica,Ambato,2,54.19,108.38
+2082,2026-06-07,Teclado Mecánico,Electrónica,Quito,2,70.32,140.64
+2083,2026-06-07,Audífonos Bluetooth,Electrónica,Ambato,2,59.03,118.06
+2084,2026-06-07,Monitor 27'',Electrónica,Cuenca,1,304.28,304.28
+2085,2026-06-07,Audífonos Bluetooth,Electrónica,Guayaquil,1,61.48,61.48
+2086,2026-06-07,Mouse Inalámbrico,Electrónica,Cuenca,1,17.9,17.9
+2087,2026-06-07,Teclado Mecánico,Electrónica,Ambato,1,76.23,76.23
+2088,2026-06-07,Silla Ergonómica,Oficina,Cuenca,3,218.45,655.35
+2089,2026-06-08,Monitor 27'',Electrónica,Ambato,1,281.95,281.95
+2090,2026-06-08,Monitor 27'',Electrónica,Guayaquil,1,302.14,302.14
+2091,2026-06-08,Escritorio Ajustable,Oficina,Quito,1,378.53,378.53
+2092,2026-06-08,Mouse Inalámbrico,Electrónica,Guayaquil,1,16.84,16.84
+2093,2026-06-08,Silla Ergonómica,Oficina,Ambato,3,204.67,614.01
+2094,2026-06-08,Monitor 27'',Electrónica,Ambato,1,305.55,305.55
+2095,2026-06-08,Audífonos Bluetooth,Electrónica,Cuenca,1,60.31,60.31
+2096,2026-06-09,Teclado Mecánico,Electrónica,Quito,1,75.58,75.58
+2097,2026-06-09,Monitor 27'',Electrónica,Quito,2,322.17,644.34
+2098,2026-06-09,Audífonos Bluetooth,Electrónica,Ambato,2,54.55,109.1
+2099,2026-06-10,Laptop Pro 14,Electrónica,Quito,2,892.88,1785.76
+2100,2026-06-10,Mouse Inalámbrico,Electrónica,Guayaquil,2,16.87,33.74
+2101,2026-06-10,Mouse Inalámbrico,Electrónica,Ambato,1,17.29,17.29
+2102,2026-06-10,Monitor 27'',Electrónica,Guayaquil,1,309.54,309.54
+2103,2026-06-10,Lámpara LED,Oficina,Cuenca,2,25.37,50.74
+2104,2026-06-11,Audífonos Bluetooth,Electrónica,Quito,2,57.84,115.68
+2105,2026-06-11,Silla Ergonómica,Oficina,Cuenca,2,216.15,432.3
+2106,2026-06-11,Silla Ergonómica,Oficina,Cuenca,1,217.8,217.8
+2107,2026-06-11,Teclado Mecánico,Electrónica,Cuenca,1,78.71,78.71
+2108,2026-06-11,Lámpara LED,Oficina,Cuenca,2,24.11,48.22
+2109,2026-06-11,Monitor 27'',Electrónica,Cuenca,1,288.95,288.95
+2110,2026-06-11,Teclado Mecánico,Electrónica,Ambato,4,72.53,290.12
+2111,2026-06-11,Laptop Pro 14,Electrónica,Quito,2,995.07,1990.14
+2112,2026-06-12,Silla Ergonómica,Oficina,Cuenca,4,207.96,831.84
+2113,2026-06-12,Monitor 27'',Electrónica,Cuenca,1,293.64,293.64
+2114,2026-06-12,Silla Ergonómica,Oficina,Guayaquil,1,213.19,213.19
+2115,2026-06-12,Silla Ergonómica,Oficina,Guayaquil,1,227.36,227.36
+2116,2026-06-12,Monitor 27'',Electrónica,Ambato,1,292.96,292.96
+2117,2026-06-12,Monitor 27'',Electrónica,Ambato,2,312.65,625.3
+2118,2026-06-12,Silla Ergonómica,Oficina,Quito,1,227.67,227.67
+2119,2026-06-13,Laptop Pro 14,Electrónica,Quito,2,937.12,1874.24
+2120,2026-06-13,Laptop Pro 14,Electrónica,Ambato,3,902.65,2707.95
+2121,2026-06-13,Lámpara LED,Oficina,Guayaquil,3,22.95,68.85
+2122,2026-06-13,Laptop Pro 14,Electrónica,Quito,2,945.09,1890.18
+2123,2026-06-13,Escritorio Ajustable,Oficina,Guayaquil,1,360.2,360.2
+2124,2026-06-13,Teclado Mecánico,Electrónica,Quito,1,69.98,69.98
+2125,2026-06-13,Lámpara LED,Oficina,Quito,4,25.32,101.28
+2126,2026-06-13,Monitor 27'',Electrónica,Guayaquil,1,315.57,315.57
+2127,2026-06-13,Silla Ergonómica,Oficina,Quito,1,213.7,213.7
+2128,2026-06-13,Lámpara LED,Oficina,Ambato,1,23.99,23.99
+2129,2026-06-13,Silla Ergonómica,Oficina,Guayaquil,2,213.87,427.74
+2130,2026-06-14,Monitor 27'',Electrónica,Guayaquil,1,325.36,325.36
+2131,2026-06-14,Monitor 27'',Electrónica,Cuenca,1,315.12,315.12
+2132,2026-06-14,Mouse Inalámbrico,Electrónica,Cuenca,1,17.8,17.8
+2133,2026-06-14,Teclado Mecánico,Electrónica,Quito,1,71.38,71.38
+2134,2026-06-14,Escritorio Ajustable,Oficina,Ambato,1,361.93,361.93
+2135,2026-06-14,Silla Ergonómica,Oficina,Guayaquil,1,228.5,228.5
+2136,2026-06-14,Monitor 27'',Electrónica,Quito,2,286.25,572.5
+2137,2026-06-14,Mouse Inalámbrico,Electrónica,Guayaquil,2,17.32,34.64
+2138,2026-06-14,Escritorio Ajustable,Oficina,Quito,1,381.55,381.55
+2139,2026-06-14,Escritorio Ajustable,Oficina,Guayaquil,1,343.3,343.3
+2140,2026-06-14,Monitor 27'',Electrónica,Cuenca,1,303.33,303.33
+2141,2026-06-15,Audífonos Bluetooth,Electrónica,Quito,2,62.93,125.86
+2142,2026-06-15,Lámpara LED,Oficina,Quito,1,24.99,24.99
+2143,2026-06-15,Escritorio Ajustable,Oficina,Cuenca,1,358.19,358.19
+2144,2026-06-15,Laptop Pro 14,Electrónica,Quito,1,989.69,989.69
+2145,2026-06-15,Lámpara LED,Oficina,Cuenca,2,24.99,49.98
+2146,2026-06-15,Mouse Inalámbrico,Electrónica,Ambato,1,19.06,19.06
+2147,2026-06-15,Monitor 27'',Electrónica,Quito,4,302.65,1210.6
+2148,2026-06-16,Audífonos Bluetooth,Electrónica,Guayaquil,3,58.78,176.34
+2149,2026-06-16,Monitor 27'',Electrónica,Quito,1,300.3,300.3
+2150,2026-06-16,Laptop Pro 14,Electrónica,Cuenca,1,930.44,930.44
+2151,2026-06-16,Audífonos Bluetooth,Electrónica,Cuenca,1,55.41,55.41
+2152,2026-06-16,Teclado Mecánico,Electrónica,Cuenca,1,70.9,70.9
+2153,2026-06-17,Escritorio Ajustable,Oficina,Quito,3,392.75,1178.25
+2154,2026-06-17,Escritorio Ajustable,Oficina,Ambato,1,361.48,361.48
+2155,2026-06-17,Silla Ergonómica,Oficina,Guayaquil,1,210.61,210.61
+2156,2026-06-18,Monitor 27'',Electrónica,Cuenca,1,298.83,298.83
+2157,2026-06-18,Teclado Mecánico,Electrónica,Guayaquil,1,68.98,68.98
+2158,2026-06-18,Monitor 27'',Electrónica,Guayaquil,3,293.37,880.11
+2159,2026-06-18,Lámpara LED,Oficina,Guayaquil,4,26.16,104.64
+2160,2026-06-18,Silla Ergonómica,Oficina,Quito,1,216.39,216.39
+2161,2026-06-18,Silla Ergonómica,Oficina,Quito,1,227.03,227.03
+2162,2026-06-19,Lámpara LED,Oficina,Cuenca,4,23.64,94.56
+2163,2026-06-19,Silla Ergonómica,Oficina,Guayaquil,2,201.52,403.04
+2164,2026-06-19,Laptop Pro 14,Electrónica,Cuenca,2,942.21,1884.42
+2165,2026-06-19,Monitor 27'',Electrónica,Quito,1,289.74,289.74
+2166,2026-06-19,Teclado Mecánico,Electrónica,Guayaquil,1,76.27,76.27
+2167,2026-06-20,Audífonos Bluetooth,Electrónica,Ambato,2,57.37,114.74
+2168,2026-06-20,Audífonos Bluetooth,Electrónica,Guayaquil,1,55.47,55.47
+2169,2026-06-20,Laptop Pro 14,Electrónica,Cuenca,1,993.06,993.06
+2170,2026-06-20,Lámpara LED,Oficina,Guayaquil,1,25.02,25.02
+2171,2026-06-20,Monitor 27'',Electrónica,Ambato,1,322.11,322.11
+2172,2026-06-20,Audífonos Bluetooth,Electrónica,Guayaquil,2,61.8,123.6
+2173,2026-06-20,Lámpara LED,Oficina,Ambato,1,22.66,22.66
+2174,2026-06-20,Teclado Mecánico,Electrónica,Quito,1,78.07,78.07
+2175,2026-06-20,Mouse Inalámbrico,Electrónica,Quito,1,18.94,18.94
+2176,2026-06-20,Monitor 27'',Electrónica,Quito,1,297.4,297.4
+2177,2026-06-20,Lámpara LED,Oficina,Quito,1,24.86,24.86
+2178,2026-06-20,Monitor 27'',Electrónica,Cuenca,1,297.51,297.51
+2179,2026-06-20,Escritorio Ajustable,Oficina,Quito,1,366.08,366.08
+2180,2026-06-21,Silla Ergonómica,Oficina,Quito,1,219.32,219.32
+2181,2026-06-21,Mouse Inalámbrico,Electrónica,Guayaquil,1,18.27,18.27
+2182,2026-06-21,Lámpara LED,Oficina,Guayaquil,1,24.19,24.19
+2183,2026-06-21,Audífonos Bluetooth,Electrónica,Guayaquil,1,60.41,60.41
+2184,2026-06-21,Audífonos Bluetooth,Electrónica,Guayaquil,1,56.92,56.92
+2185,2026-06-21,Mouse Inalámbrico,Electrónica,Cuenca,1,18.61,18.61
+2186,2026-06-21,Mouse Inalámbrico,Electrónica,Guayaquil,1,17.72,17.72
+2187,2026-06-21,Lámpara LED,Oficina,Guayaquil,1,22.66,22.66
+2188,2026-06-21,Teclado Mecánico,Electrónica,Guayaquil,1,74.92,74.92
+2189,2026-06-21,Silla Ergonómica,Oficina,Quito,3,203.9,611.7
+2190,2026-06-21,Lámpara LED,Oficina,Ambato,1,25.24,25.24
+2191,2026-06-21,Escritorio Ajustable,Oficina,Guayaquil,2,348.7,697.4
+2192,2026-06-21,Monitor 27'',Electrónica,Quito,1,314.59,314.59
+2193,2026-06-21,Audífonos Bluetooth,Electrónica,Quito,1,58.49,58.49
+2194,2026-06-22,Audífonos Bluetooth,Electrónica,Ambato,1,59.3,59.3
+2195,2026-06-22,Audífonos Bluetooth,Electrónica,Quito,1,54.71,54.71
+2196,2026-06-22,Monitor 27'',Electrónica,Guayaquil,3,291.93,875.79
+2197,2026-06-22,Laptop Pro 14,Electrónica,Cuenca,1,862.85,862.85
+2198,2026-06-22,Laptop Pro 14,Electrónica,Cuenca,1,859.62,859.62
+2199,2026-06-22,Teclado Mecánico,Electrónica,Ambato,3,68.05,204.15
+2200,2026-06-22,Silla Ergonómica,Oficina,Guayaquil,1,207.38,207.38
+2201,2026-06-23,Teclado Mecánico,Electrónica,Cuenca,3,68.55,205.65
+2202,2026-06-23,Teclado Mecánico,Electrónica,Quito,1,71.76,71.76
+2203,2026-06-23,Lámpara LED,Oficina,Ambato,2,22.74,45.48
+2204,2026-06-23,Silla Ergonómica,Oficina,Cuenca,1,226.36,226.36
+2205,2026-06-23,Lámpara LED,Oficina,Quito,1,25.11,25.11
+2206,2026-06-23,Mouse Inalámbrico,Electrónica,Quito,1,19.37,19.37
+2207,2026-06-24,Escritorio Ajustable,Oficina,Cuenca,1,390.32,390.32
+2208,2026-06-24,Teclado Mecánico,Electrónica,Ambato,3,74.41,223.23
+2209,2026-06-24,Audífonos Bluetooth,Electrónica,Guayaquil,1,55.62,55.62
+2210,2026-06-24,Escritorio Ajustable,Oficina,Quito,4,342.09,1368.36
+2211,2026-06-24,Audífonos Bluetooth,Electrónica,Guayaquil,2,55.06,110.12
+2212,2026-06-24,Lámpara LED,Oficina,Guayaquil,1,23.75,23.75
+2213,2026-06-25,Monitor 27'',Electrónica,Quito,2,290.83,581.66
+2214,2026-06-25,Escritorio Ajustable,Oficina,Quito,1,373.35,373.35
+2215,2026-06-25,Mouse Inalámbrico,Electrónica,Quito,2,17.6,35.2
+2216,2026-06-26,Monitor 27'',Electrónica,Ambato,1,294.71,294.71
+2217,2026-06-26,Audífonos Bluetooth,Electrónica,Ambato,2,59.81,119.62
+2218,2026-06-26,Silla Ergonómica,Oficina,Cuenca,2,227.44,454.88
+2219,2026-06-26,Audífonos Bluetooth,Electrónica,Quito,2,57.73,115.46
+2220,2026-06-27,Teclado Mecánico,Electrónica,Cuenca,1,67.71,67.71
+2221,2026-06-27,Teclado Mecánico,Electrónica,Quito,1,69.18,69.18
+2222,2026-06-27,Teclado Mecánico,Electrónica,Guayaquil,4,74.55,298.2
+2223,2026-06-27,Lámpara LED,Oficina,Cuenca,1,22.94,22.94
+2224,2026-06-27,Teclado Mecánico,Electrónica,Quito,2,70.55,141.1
+2225,2026-06-27,Audífonos Bluetooth,Electrónica,Cuenca,3,57.34,172.02
+2226,2026-06-27,Monitor 27'',Electrónica,Cuenca,1,287.14,287.14
+2227,2026-06-27,Laptop Pro 14,Electrónica,Ambato,2,985.15,1970.3
+2228,2026-06-27,Laptop Pro 14,Electrónica,Guayaquil,2,983.96,1967.92
+2229,2026-06-27,Monitor 27'',Electrónica,Cuenca,1,301.48,301.48
+2230,2026-06-27,Teclado Mecánico,Electrónica,Guayaquil,1,77.31,77.31
+2231,2026-06-28,Audífonos Bluetooth,Electrónica,Quito,1,61.78,61.78
+2232,2026-06-28,Laptop Pro 14,Electrónica,Quito,1,861.27,861.27
+2233,2026-06-28,Teclado Mecánico,Electrónica,Cuenca,1,68.02,68.02
+2234,2026-06-28,Laptop Pro 14,Electrónica,Guayaquil,1,899.48,899.48
+2235,2026-06-28,Teclado Mecánico,Electrónica,Cuenca,1,70.72,70.72
+2236,2026-06-28,Audífonos Bluetooth,Electrónica,Guayaquil,2,56.45,112.9
+2237,2026-06-29,Mouse Inalámbrico,Electrónica,Quito,1,18.38,18.38
+2238,2026-06-29,Monitor 27'',Electrónica,Cuenca,1,304.55,304.55
+2239,2026-06-29,Silla Ergonómica,Oficina,Guayaquil,3,224.53,673.59
+2240,2026-06-29,Silla Ergonómica,Oficina,Cuenca,1,218.24,218.24
+2241,2026-06-29,Audífonos Bluetooth,Electrónica,Quito,1,54.26,54.26
